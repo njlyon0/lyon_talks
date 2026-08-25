@@ -2,8 +2,8 @@
 title: "Site Home"
 ---
 
-This website (and the repository that supports it) are a convenient mechanism for (A) sharing LTER-associated presentations, (B) standardizing formatting conventions of those talks, and (C) incentivizing me to engage more deeply with Quarto presentations.
+This website houses some of my "one-off" presentations. This designation typically focuses on short-form (e.g., \<1 hour) presentations that do not fit nicely into a more specific website of mine (e.g., my website of [miscellaneous tutorials](https://njlyon0.github.io/teach_tutorials/), the [R/Python Bilingualism](https://njlyon0.github.io/teach_r-for-biologists/) website)
 
 ## {{< fa compass >}} Navigating this Website
 
-See the entries in the sidebar for talks grouped by my affiliation when giving the presentation.
+See the entries in the sidebar on the left of this page for talks grouped by the audience I had in mind.
