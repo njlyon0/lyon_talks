@@ -598,6 +598,13 @@
     "text": "Thanks! Questions?\n \n\n\n\n\n\n\n Team Science Practices; Inclusive Facilitation; Supporting D.E.C. Thinking; Authorship & Intellectual Credit; Project Management; Logic Models; Communicating Findings\n\n\n\n\n\n\n\n Reproducibility Best Practices; Version Control; Data Discovery & Management; Data Visualization and Exploration; Data Wrangling; Analysis & Modeling; Spatial Data & Interactivity; Reproducible Reports"
   },
   {
+    "objectID": "slides/portfolio_ssecr.html#thanks-questions",
+    "href": "slides/portfolio_ssecr.html#thanks-questions",
+    "title": "SSECR: Synthesis Science Course Development",
+    "section": "Thanks! Questions?",
+    "text": "Thanks! Questions?"
+  },
+  {
     "objectID": "portfolio.html",
     "href": "portfolio.html",
     "title": "Portfolio Presentations",
@@ -610,11 +617,11 @@
     ]
   },
   {
-    "objectID": "portfolio.html#synthesis-skills-for-early-career-researchers-ssecr",
-    "href": "portfolio.html#synthesis-skills-for-early-career-researchers-ssecr",
+    "objectID": "portfolio.html#synthesis-science-course-development",
+    "href": "portfolio.html#synthesis-science-course-development",
     "title": "Portfolio Presentations",
-    "section": "Synthesis Skills for Early Career Researchers (SSECR)",
-    "text": "Synthesis Skills for Early Career Researchers (SSECR)\nOne of the projects that I am most proud to have worked on is the Long Term Ecological Research Network’s SSECR course. The most tangible output of this project was the course website (lter.github.io/ssecr), but working on this project gave me the opportunity to work extensively with a large team to create and maintain a wide-reaching website that supported a diverse audience of early career researchers. The technical, interpersonal, and project management challenges associated with this effort were invaluable to my development asa data scientist and I could not be more proud of what our team has produced.",
+    "section": "Synthesis Science Course Development",
+    "text": "Synthesis Science Course Development\nOne of the projects that I am most proud to have worked on is the Long Term Ecological Research Network’s SSECR (Synthesis Skills for Early Career Researchers) course. The most tangible output of this project was the course website (lter.github.io/ssecr), but working on this project gave me the opportunity to work extensively with a large team to create and maintain a wide-reaching website that supported a diverse audience of early career researchers. The technical, interpersonal, and project management challenges associated with this effort were invaluable to my development asa data scientist and I could not be more proud of what our team has produced.\n\n\n Full Screen",
     "crumbs": [
       "Profile",
       "Audience Categories",
