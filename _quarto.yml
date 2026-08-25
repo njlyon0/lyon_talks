@@ -21,10 +21,10 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
-      - section: "2022-20xx"
+      - section: "Audience Categories"
         contents:
-          - text: "LTER Talks"
-            href: lter.qmd
+        - text: "LTER & NCEAS"
+          href: lter.qmd
   page-footer:
     center: "Copyright &copy; 2026, Nicholas J Lyon"
 
