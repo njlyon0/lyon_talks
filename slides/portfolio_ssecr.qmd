@@ -34,6 +34,10 @@ The panel is fluent in a diverse set of technologies and domains, but treat us a
 - Reproducibility & Reliability
 - Lessons Learned
 
+:::{.aside}
+To jump straight to the course content, visit [lter.github.io/ssecr](https://lter.github.io/ssecr/)
+:::
+
 ## LTER Network{.smaller}
 
 ![](images_lter/logo-lter.png){.absolute alt="Long Term Ecological Research (LTER) Network logo" top=-21 left=1000 width="10%"}
@@ -69,11 +73,27 @@ The panel is fluent in a diverse set of technologies and domains, but treat us a
 Figure from _[Elmendorf et al. 2026](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70378)_
 :::
 
+## Lyon & Synthesis{.smaller}
+
+- My role at the LNO is to support working groups, including:
+    - Offer advice on reproducibility, organization, coding, etc.
+    - Create & offer workshops & trainings
+    - Write & review code for data harmonization, QC, analysis, visualization, dashboards, etc.
+    - Draft relevant piece(s) of Methods/Results of peer-reviewed manuscripts
+- From 2022-26, have supported 180+ researchers across 17 working groups
+    - Often warranted inclusion as a co-author
+- Over time, developed insight into what makes groups function best
+    - Plus common team dynamics obstacles and proven solutions to them
+
+:::{.aside}
+For more details on the kind of support I provide, visit [lter.github.io/scicomp](https://lter.github.io/scicomp/)
+:::
+
 ## Working Groups & ECRs{.smaller}
 
 - Nearly all groups include early career researchers (ECRs)
-    - Typically graduate students and post-docs
-    - Sometimes even undergraduates!
+    - Typically doctoral students and post-docs
+    - Sometimes Master's and undergraduate students!
 - ECRs get a _ton_ out of participating
     - Networking, leadership opportunities, publications, job opportunities, etc.
 - Groups get a lot out of including ECRs as well!
@@ -85,29 +105,62 @@ Figure from _[Elmendorf et al. 2026](https://besjournals.onlinelibrary.wiley.com
 - Inspired development of a course to provide these skills
     - <u>S</u>ynthesis <u>S</u>kills for <u>E</u>arly <u>C</u>areer <u>R</u>esearchers (SSECR)
 - SSECR aims to train ECRs in needed technical _and_ interpersonal skills skills
+    - Synthesis science is inherently collaborative 
+    - ECRs frequently indicated they weren't formally trained in either sphere
 - Timed to leave students well-prepared to apply for LNO working group funding
 
 ## SSECR & LTER Strategic Plan
 
-![](images_lter/diagram-justice-full.jpg){.absolute top=89 left=10}
+![](images_lter/diagram-justice-full.jpg){.absolute alt="Flowchart of 2024 LTER Network strategic plan where (from left to right) actions lead to outputs, lead to long-term outcomes, and finally to two primary impacts" top=89 left=10}
 
 :::{.r-stack}
-![](images_lter/diagram-justice-ssecr.jpg){.fragment .absolute top=60, left=10}
+![](images_lter/diagram-justice-ssecr.jpg){.fragment .absolute alt="Flowchart of 2024 LTER Network strategic plan where (from left to right) actions lead to outputs, lead to long-term outcomes, and finally to two primary impacts. Only items related to the SSECR 'action' are included in this version of the graphic" top=60, left=10}
 :::
-
-## Synthesis Course Motivation{.smaller}
-
-
 
 ## Audience{.smaller}
 
+::::{.columns}
+:::{.column width="50%"}
+### Cohort #1 (2024-25)
 
+- 25 students (Master's / PhD / post-doc)
+- Were actively working at an **LTER site**
+- Willing to commit to **3 hours biweekly for 9 months**
 
-## LTER Strategic Value{.smaller}
+:::
+:::{.column width="50%"}
+### Cohort #2 (2026)
 
+- 27 students (PhD / post-doc)
+- Active/past work at **long-term site**
+- Willing to commit to **2 hours weekly for 4 months**
+
+:::
+::::
+
+<br>
+
+For both cohorts:
+
+- Wanted students with some prior research experience
+    - No requirement for _synthesis_ experience
+
+## Audience (cont.){.smaller}
+
+- SSECR is/was offered synchronously (mostly online)
+    - _But_ we wanted course materials to be free and publicly-available
+- Each part of course was built to maximize utility for asynchronous learners
+    - Whether or not they were actively involved with the LTER Network
+- This ethos shaped several structural elements of the course
+    - In ways that were & weren't readily visible to students
 
 ## Technical Approaches{.smaller}
 
+- {{< fa brands git-alt >}} Git - version control
+- {{< fa globe >}} Quarto - website development
+- {{< fa brands github >}} GitHub - website hosting, GitHub Action (CI) for website rendering, project management, team coordination
+- {{< fa brands r-project >}} R - embedded code demos
+- {{< fa brands google-drive >}} Google Drive - internal documentation, course in/outputs 
 
 ## Reproducibility & Reliability{.smaller}
 
@@ -119,7 +172,10 @@ Figure from _[Elmendorf et al. 2026](https://besjournals.onlinelibrary.wiley.com
 
 
 
-## [Thanks! Questions?]{.cream} {.smaller background-image="images_general/pic-flea-beetle.jpg"}
+## [Thanks! Questions?]{.cream} {.smaller background-image="images_general/pic-flea-beetle.jpg" alt="Photo of a pigweed flea beetle with wings spead, about to take flight"}
 
 ![](images_lter/logo-lter.png){.absolute alt="Long Term Ecological Research (LTER) Network logo" top=-21 left=1000 width="10%"}
 
+:::{.aside}
+[Photo credit: _Nick J Lyon_]{.cream}
+:::
