@@ -25,6 +25,8 @@ website:
         contents:
         - text: "LTER & NCEAS"
           href: lter.qmd
+        - text: "Portfolio"
+          href: portfolio.qmd
   page-footer:
     center: "Copyright &copy; 2026, Nicholas J Lyon"
 
