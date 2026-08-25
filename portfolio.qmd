@@ -4,16 +4,10 @@ title: "Portfolio Presentations"
 
 I sometimes need to present on projects that are relevant to my portfolio as a data scientist. Because these presentations can be offered more than once–and to different audiences–even presentations given exclusively to an audience captured elsewhere in this website's sidebar are still linked in this page.
 
-## Synthesis Skills for Early Career Researchers (SSECR)
+## Synthesis Science Course Development
 
-One of the projects that I am most proud to have worked on is the Long Term Ecological Research Network's SSECR course. The most tangible output of this project was the course website ([lter.github.io/ssecr](https://lter.github.io/ssecr/)), but working on this project gave me the opportunity to work extensively with a large team to create and maintain a wide-reaching website that supported a diverse audience of early career researchers. The technical, interpersonal, and project management challenges associated with this effort were invaluable to my development asa data scientist and I could not be more proud of what our team has produced.
+One of the projects that I am most proud to have worked on is the Long Term Ecological Research Network's SSECR (Synthesis Skills for Early Career Researchers) course. The most tangible output of this project was the course website ([lter.github.io/ssecr](https://lter.github.io/ssecr/)), but working on this project gave me the opportunity to work extensively with a large team to create and maintain a wide-reaching website that supported a diverse audience of early career researchers. The technical, interpersonal, and project management challenges associated with this effort were invaluable to my development asa data scientist and I could not be more proud of what our team has produced.
 
-<!---
+<iframe class="slide-deck" src="slides/portfolio_ssecr.html" height="420" width="750" style="border: 1px solid #2e3846;"></iframe>
 
-Delete the faux arrows when the slide deck is ready!
-
-<iframe class="slide-deck" src="slides/lter-ssecr_roundtable-2024.html" height="420" width="750" style="border: 1px solid #2e3846;"></iframe>
-
-{{< fa person-chalkboard >}} [Full Screen](slides/lter-ssecr_roundtable-2024.qmd){target="_blank"}
-
---->
+{{< fa person-chalkboard >}} [Full Screen](slides/portfolio_ssecr.qmd){target="_blank"}
