@@ -1,0 +1,31 @@
+---
+title: "SSECR: Synthesis Science Course Development"
+author: "Nick J Lyon"
+engine: knitr
+format: 
+  revealjs: 
+    slide-number: c
+    scrollable: false
+    code-overflow: wrap
+    code-line-numbers: false
+    code-copy: hover
+    theme: [simple, slides_theme.scss]
+    reference-location: document
+---
+
+<!---
+Please prepare a 45-minute slide presentation on a data science project you led or to which you made major
+contributions. We will be looking for:
+- the project's motivation
+- who it mattered to
+- your technical approach
+- how you engineered the work for reliability and reproducibility
+- what you would do differently now
+
+The panel is fluent in a diverse set of technologies and domains, but treat us as if we were unfamiliar with your domain (whether we are or not).
+--->
+
+## [Thanks! Questions?]{.cream} {.smaller background-image="images_general/pic-flea-beetle.jpg"}
+
+![](images_lter/logo-lter.png){.absolute alt="Long Term Ecological Research (LTER) Network logo" top=-21 left=1000 width="10%"}
+
