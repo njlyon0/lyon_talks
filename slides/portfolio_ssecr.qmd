@@ -25,6 +25,100 @@ contributions. We will be looking for:
 The panel is fluent in a diverse set of technologies and domains, but treat us as if we were unfamiliar with your domain (whether we are or not).
 --->
 
+## Outline
+
+- Long Term Ecological Research (LTER) Network Background
+- Synthesis Course Motivation
+- Audience & Strategic Value
+- Technical Approaches
+- Reproducibility & Reliability
+- Lessons Learned
+
+## LTER Network{.smaller}
+
+![](images_lter/logo-lter.png){.absolute alt="Long Term Ecological Research (LTER) Network logo" top=-21 left=1000 width="10%"}
+![](images_lter/logo-nsf.png){.absolute alt="National Science Foundation (NSF) logo" top=85 left=1000 width="10%"}
+
+![](images_lter/map-lter-sites.png){.absolute top=40 left=550 width="38%" alt="Map of the sites in the LTER Network as of August 2026"}
+
+- NSF-funded
+- Established in 1980
+- 26 sites currently in the network
+    - & LTER Network Office (LNO)
+- Thousands of investigators
+- **Hugely** productive!
+    - \>7000 public datasets
+    - \>17000 journal articles
+
+## LTER & Synthesis{.smaller}
+
+- LTER Network Office funds synthesis working groups
+    - \~2-4 / year
+- For LTER, "synthesis" means:
+
+> Bringing together <u>existing data</u> from many sources in order to test novel hypotheses
+
+- Inclusion of LTER data is required but need not be _all_ LTER data
+- Groups are _immensely_ enthusiastic, curious, and productive
+
+## Working Group Process{.smaller}
+
+![](images_lter/diagram-group-process.png){fig-align="center" width="65%" alt="The trajectory for group-­based synthesis typically moves from a small leadership group through meetings of various modalities focused on ideation, planning, data discovery, analytical decision-­making, coding, writing/revision and documentation, with each meeting focusing on just a few of these steps. This process is rarely linear and may involve detours, semi-­ independent subgroups and spin-off projects"}
+
+:::{.aside}
+Figure from _[Elmendorf et al. 2026](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70378)_
+:::
+
+## Working Groups & ECRs{.smaller}
+
+- Nearly all groups include early career researchers (ECRs)
+    - Typically graduate students and post-docs
+    - Sometimes even undergraduates!
+- ECRs get a _ton_ out of participating
+    - Networking, leadership opportunities, publications, job opportunities, etc.
+- Groups get a lot out of including ECRs as well!
+    - Novel analytical methods, new perspectives, coding/technical literacy
+
+## Synthesis Training & ECRs{.smaller}
+
+- ECR demand for synthesis training **_far_** outstrips working group capacity
+- Inspired development of a course to provide these skills
+    - <u>S</u>ynthesis <u>S</u>kills for <u>E</u>arly <u>C</u>areer <u>R</u>esearchers (SSECR)
+- SSECR aims to train ECRs in needed technical _and_ interpersonal skills skills
+- Timed to leave students well-prepared to apply for LNO working group funding
+
+## SSECR & LTER Strategic Plan
+
+![](images_lter/diagram-justice-full.jpg){.absolute top=89 left=10}
+
+:::{.r-stack}
+![](images_lter/diagram-justice-ssecr.jpg){.fragment .absolute top=60, left=10}
+:::
+
+## Synthesis Course Motivation{.smaller}
+
+
+
+## Audience{.smaller}
+
+
+
+## LTER Strategic Value{.smaller}
+
+
+## Technical Approaches{.smaller}
+
+
+## Reproducibility & Reliability{.smaller}
+
+
+## Project Management{.smaller}
+
+
+## Lessons Learned{.smaller}
+
+
+
 ## [Thanks! Questions?]{.cream} {.smaller background-image="images_general/pic-flea-beetle.jpg"}
 
 ![](images_lter/logo-lter.png){.absolute alt="Long Term Ecological Research (LTER) Network logo" top=-21 left=1000 width="10%"}
