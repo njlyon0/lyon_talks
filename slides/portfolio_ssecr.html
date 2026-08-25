@@ -7,7 +7,9 @@
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet"><meta charset="utf-8">
   <meta name="generator" content="quarto-1.10.18">
 
   <meta name="author" content="Nick J Lyon">
@@ -169,7 +171,10 @@ The panel is fluent in a diverse set of technologies and domains, but treat us a
 <li>Reproducibility &amp; Reliability</li>
 <li>Lessons Learned</li>
 </ul>
-</section>
+
+<aside><div>
+<p>To jump straight to the course content, visit <a href="https://lter.github.io/ssecr/">lter.github.io/ssecr</a></p>
+</div></aside></section>
 <section id="lter-network" class="slide level2 smaller">
 <h2>LTER Network</h2>
 <p><img data-src="images_lter/logo-lter.png" class="absolute" style="top: -21px; left: 1000px; width: 10%; " alt="Long Term Ecological Research (LTER) Network logo"> <img data-src="images_lter/logo-nsf.png" class="absolute" style="top: 85px; left: 1000px; width: 10%; " alt="National Science Foundation (NSF) logo"></p>
@@ -217,13 +222,36 @@ The panel is fluent in a diverse set of technologies and domains, but treat us a
 <aside><div>
 <p>Figure from <em><a href="https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70378">Elmendorf et al.&nbsp;2026</a></em></p>
 </div></aside></section>
+<section id="lyon-synthesis" class="slide level2 smaller">
+<h2>Lyon &amp; Synthesis</h2>
+<ul>
+<li>My role at the LNO is to support working groups, including:
+<ul>
+<li>Offer advice on reproducibility, organization, coding, etc.</li>
+<li>Create &amp; offer workshops &amp; trainings</li>
+<li>Write &amp; review code for data harmonization, QC, analysis, visualization, dashboards, etc.</li>
+<li>Draft relevant piece(s) of Methods/Results of peer-reviewed manuscripts</li>
+</ul></li>
+<li>From 2022-26, have supported 180+ researchers across 17 working groups
+<ul>
+<li>Often warranted inclusion as a co-author</li>
+</ul></li>
+<li>Over time, developed insight into what makes groups function best
+<ul>
+<li>Plus common team dynamics obstacles and proven solutions to them</li>
+</ul></li>
+</ul>
+
+<aside><div>
+<p>For more details on the kind of support I provide, visit <a href="https://lter.github.io/scicomp/">lter.github.io/scicomp</a></p>
+</div></aside></section>
 <section id="working-groups-ecrs" class="slide level2 smaller">
 <h2>Working Groups &amp; ECRs</h2>
 <ul>
 <li>Nearly all groups include early career researchers (ECRs)
 <ul>
-<li>Typically graduate students and post-docs</li>
-<li>Sometimes even undergraduates!</li>
+<li>Typically doctoral students and post-docs</li>
+<li>Sometimes Master’s and undergraduate students!</li>
 </ul></li>
 <li>ECRs get a <em>ton</em> out of participating
 <ul>
@@ -243,28 +271,74 @@ The panel is fluent in a diverse set of technologies and domains, but treat us a
 <ul>
 <li><u>S</u>ynthesis <u>S</u>kills for <u>E</u>arly <u>C</u>areer <u>R</u>esearchers (SSECR)</li>
 </ul></li>
-<li>SSECR aims to train ECRs in needed technical <em>and</em> interpersonal skills skills</li>
+<li>SSECR aims to train ECRs in needed technical <em>and</em> interpersonal skills skills
+<ul>
+<li>Synthesis science is inherently collaborative</li>
+<li>ECRs frequently indicated they weren’t formally trained in either sphere</li>
+</ul></li>
 <li>Timed to leave students well-prepared to apply for LNO working group funding</li>
 </ul>
 </section>
 <section id="ssecr-lter-strategic-plan" class="slide level2">
 <h2>SSECR &amp; LTER Strategic Plan</h2>
-<p><img data-src="images_lter/diagram-justice-full.jpg" class="absolute" style="top: 89px; left: 10px; "></p>
+<p><img data-src="images_lter/diagram-justice-full.jpg" class="absolute" style="top: 89px; left: 10px; " alt="Flowchart of 2024 LTER Network strategic plan where (from left to right) actions lead to outputs, lead to long-term outcomes, and finally to two primary impacts"></p>
 <div class="r-stack">
-<p><img data-src="images_lter/diagram-justice-ssecr.jpg" class="fragment absolute" style="top: 60,; left: 10px; "></p>
+<p><img data-src="images_lter/diagram-justice-ssecr.jpg" class="fragment absolute" style="top: 60,; left: 10px; " alt="Flowchart of 2024 LTER Network strategic plan where (from left to right) actions lead to outputs, lead to long-term outcomes, and finally to two primary impacts. Only items related to the SSECR 'action' are included in this version of the graphic"></p>
 </div>
-</section>
-<section id="synthesis-course-motivation" class="slide level2 smaller">
-<h2>Synthesis Course Motivation</h2>
 </section>
 <section id="audience" class="slide level2 smaller">
 <h2>Audience</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="cohort-1-2024-25">Cohort #1 (2024-25)</h3>
+<ul>
+<li>25 students (Master’s / PhD / post-doc)</li>
+<li>Were actively working at an <strong>LTER site</strong></li>
+<li>Willing to commit to <strong>3 hours biweekly for 9 months</strong></li>
+</ul>
+</div><div class="column" style="width:50%;">
+<h3 id="cohort-2-2026">Cohort #2 (2026)</h3>
+<ul>
+<li>27 students (PhD / post-doc)</li>
+<li>Active/past work at <strong>long-term site</strong></li>
+<li>Willing to commit to <strong>2 hours weekly for 4 months</strong></li>
+</ul>
+</div></div>
+<p><br></p>
+<p>For both cohorts:</p>
+<ul>
+<li>Wanted students with some prior research experience
+<ul>
+<li>No requirement for <em>synthesis</em> experience</li>
+</ul></li>
+</ul>
 </section>
-<section id="lter-strategic-value" class="slide level2 smaller">
-<h2>LTER Strategic Value</h2>
+<section id="audience-cont." class="slide level2 smaller">
+<h2>Audience (cont.)</h2>
+<ul>
+<li>SSECR is/was offered synchronously (mostly online)
+<ul>
+<li><em>But</em> we wanted course materials to be free and publicly-available</li>
+</ul></li>
+<li>Each part of course was built to maximize utility for asynchronous learners
+<ul>
+<li>Whether or not they were actively involved with the LTER Network</li>
+</ul></li>
+<li>This ethos shaped several structural elements of the course
+<ul>
+<li>In ways that were &amp; weren’t readily visible to students</li>
+</ul></li>
+</ul>
 </section>
 <section id="technical-approaches" class="slide level2 smaller">
 <h2>Technical Approaches</h2>
+<ul>
+<li><i class="fa-brands fa-git-alt" aria-label="git-alt"></i> Git -&nbsp;version control</li>
+<li><i class="fa-solid fa-globe" aria-label="globe"></i> Quarto - website development</li>
+<li><i class="fa-brands fa-github" aria-label="github"></i> GitHub - website hosting, GitHub Action (CI) for website rendering, project management, team coordination</li>
+<li><i class="fa-brands fa-r-project" aria-label="r-project"></i> R - embedded code demos</li>
+<li><i class="fa-brands fa-google-drive" aria-label="google-drive"></i> Google Drive - internal documentation, course in/outputs</li>
+</ul>
 </section>
 <section id="reproducibility-reliability" class="slide level2 smaller">
 <h2>Reproducibility &amp; Reliability</h2>
@@ -275,12 +349,15 @@ The panel is fluent in a diverse set of technologies and domains, but treat us a
 <section id="lessons-learned" class="slide level2 smaller">
 <h2>Lessons Learned</h2>
 </section>
-<section id="thanks-questions" class="slide level2 smaller" data-background-image="images_general/pic-flea-beetle.jpg">
+<section id="thanks-questions" class="slide level2 smaller" data-background-image="images_general/pic-flea-beetle.jpg" alt="Photo of a pigweed flea beetle with wings spead, about to take flight">
 <h2><span class="cream">Thanks! Questions?</span></h2>
 <p><img data-src="images_lter/logo-lter.png" class="absolute" style="top: -21px; left: 1000px; width: 10%; " alt="Long Term Ecological Research (LTER) Network logo"></p>
 
 
-</section>
+
+<aside><div>
+<p><span class="cream">Photo credit: <em>Nick J Lyon</em></span></p>
+</div></aside></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">

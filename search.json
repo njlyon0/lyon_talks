@@ -602,7 +602,7 @@
     "href": "slides/portfolio_ssecr.html#outline",
     "title": "SSECR: Synthesis Science Course Development",
     "section": "Outline",
-    "text": "Outline\n\nLong Term Ecological Research (LTER) Network Background\nSynthesis Course Motivation\nAudience & Strategic Value\nTechnical Approaches\nReproducibility & Reliability\nLessons Learned"
+    "text": "Outline\n\nLong Term Ecological Research (LTER) Network Background\nSynthesis Course Motivation\nAudience & Strategic Value\nTechnical Approaches\nReproducibility & Reliability\nLessons Learned\n\n\n\nTo jump straight to the course content, visit lter.github.io/ssecr"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#lter-network",
@@ -626,18 +626,25 @@
     "text": "Working Group Process\n\n\n\n\n\n\n\nFigure from Elmendorf et al. 2026"
   },
   {
+    "objectID": "slides/portfolio_ssecr.html#lyon-synthesis",
+    "href": "slides/portfolio_ssecr.html#lyon-synthesis",
+    "title": "SSECR: Synthesis Science Course Development",
+    "section": "Lyon & Synthesis",
+    "text": "Lyon & Synthesis\n\nMy role at the LNO is to support working groups, including:\n\nOffer advice on reproducibility, organization, coding, etc.\nCreate & offer workshops & trainings\nWrite & review code for data harmonization, QC, analysis, visualization, dashboards, etc.\nDraft relevant piece(s) of Methods/Results of peer-reviewed manuscripts\n\nFrom 2022-26, have supported 180+ researchers across 17 working groups\n\nOften warranted inclusion as a co-author\n\nOver time, developed insight into what makes groups function best\n\nPlus common team dynamics obstacles and proven solutions to them\n\n\n\n\nFor more details on the kind of support I provide, visit lter.github.io/scicomp"
+  },
+  {
     "objectID": "slides/portfolio_ssecr.html#working-groups-ecrs",
     "href": "slides/portfolio_ssecr.html#working-groups-ecrs",
     "title": "SSECR: Synthesis Science Course Development",
     "section": "Working Groups & ECRs",
-    "text": "Working Groups & ECRs\n\nNearly all groups include early career researchers (ECRs)\n\nTypically graduate students and post-docs\nSometimes even undergraduates!\n\nECRs get a ton out of participating\n\nNetworking, leadership opportunities, publications, job opportunities, etc.\n\nGroups get a lot out of including ECRs as well!\n\nNovel analytical methods, new perspectives, coding/technical literacy"
+    "text": "Working Groups & ECRs\n\nNearly all groups include early career researchers (ECRs)\n\nTypically doctoral students and post-docs\nSometimes Master’s and undergraduate students!\n\nECRs get a ton out of participating\n\nNetworking, leadership opportunities, publications, job opportunities, etc.\n\nGroups get a lot out of including ECRs as well!\n\nNovel analytical methods, new perspectives, coding/technical literacy"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#synthesis-training-ecrs",
     "href": "slides/portfolio_ssecr.html#synthesis-training-ecrs",
     "title": "SSECR: Synthesis Science Course Development",
     "section": "Synthesis Training & ECRs",
-    "text": "Synthesis Training & ECRs\n\nECR demand for synthesis training far outstrips working group capacity\nInspired development of a course to provide these skills\n\nSynthesis Skills for Early Career Researchers (SSECR)\n\nSSECR aims to train ECRs in needed technical and interpersonal skills skills\nTimed to leave students well-prepared to apply for LNO working group funding"
+    "text": "Synthesis Training & ECRs\n\nECR demand for synthesis training far outstrips working group capacity\nInspired development of a course to provide these skills\n\nSynthesis Skills for Early Career Researchers (SSECR)\n\nSSECR aims to train ECRs in needed technical and interpersonal skills skills\n\nSynthesis science is inherently collaborative\nECRs frequently indicated they weren’t formally trained in either sphere\n\nTimed to leave students well-prepared to apply for LNO working group funding"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#ssecr-lter-strategic-plan",
@@ -647,32 +654,25 @@
     "text": "SSECR & LTER Strategic Plan"
   },
   {
-    "objectID": "slides/portfolio_ssecr.html#synthesis-course-motivation",
-    "href": "slides/portfolio_ssecr.html#synthesis-course-motivation",
-    "title": "SSECR: Synthesis Science Course Development",
-    "section": "Synthesis Course Motivation",
-    "text": "Synthesis Course Motivation"
-  },
-  {
     "objectID": "slides/portfolio_ssecr.html#audience",
     "href": "slides/portfolio_ssecr.html#audience",
     "title": "SSECR: Synthesis Science Course Development",
     "section": "Audience",
-    "text": "Audience"
+    "text": "Audience\n\n\nCohort #1 (2024-25)\n\n25 students (Master’s / PhD / post-doc)\nWere actively working at an LTER site\nWilling to commit to 3 hours biweekly for 9 months\n\n\nCohort #2 (2026)\n\n27 students (PhD / post-doc)\nActive/past work at long-term site\nWilling to commit to 2 hours weekly for 4 months\n\n\n\nFor both cohorts:\n\nWanted students with some prior research experience\n\nNo requirement for synthesis experience"
   },
   {
-    "objectID": "slides/portfolio_ssecr.html#lter-strategic-value",
-    "href": "slides/portfolio_ssecr.html#lter-strategic-value",
+    "objectID": "slides/portfolio_ssecr.html#audience-cont.",
+    "href": "slides/portfolio_ssecr.html#audience-cont.",
     "title": "SSECR: Synthesis Science Course Development",
-    "section": "LTER Strategic Value",
-    "text": "LTER Strategic Value"
+    "section": "Audience (cont.)",
+    "text": "Audience (cont.)\n\nSSECR is/was offered synchronously (mostly online)\n\nBut we wanted course materials to be free and publicly-available\n\nEach part of course was built to maximize utility for asynchronous learners\n\nWhether or not they were actively involved with the LTER Network\n\nThis ethos shaped several structural elements of the course\n\nIn ways that were & weren’t readily visible to students"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#technical-approaches",
     "href": "slides/portfolio_ssecr.html#technical-approaches",
     "title": "SSECR: Synthesis Science Course Development",
     "section": "Technical Approaches",
-    "text": "Technical Approaches"
+    "text": "Technical Approaches\n\n Git - version control\n Quarto - website development\n GitHub - website hosting, GitHub Action (CI) for website rendering, project management, team coordination\n R - embedded code demos\n Google Drive - internal documentation, course in/outputs"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#reproducibility-reliability",
@@ -700,7 +700,7 @@
     "href": "slides/portfolio_ssecr.html#thanks-questions",
     "title": "SSECR: Synthesis Science Course Development",
     "section": "Thanks! Questions?",
-    "text": "Thanks! Questions?"
+    "text": "Thanks! Questions?\n\n\n\n\n\nPhoto credit: Nick J Lyon"
   },
   {
     "objectID": "portfolio.html",
