@@ -630,7 +630,7 @@
     "href": "slides/portfolio_ssecr.html#lyon-synthesis",
     "title": "SSECR: Synthesis Science Course Development",
     "section": "Lyon & Synthesis",
-    "text": "Lyon & Synthesis\n\nMy role at the LNO is to support working groups, including:\n\nOffer advice on reproducibility, organization, coding, etc.\nCreate & offer workshops & trainings\nWrite & review code for data harmonization, QC, analysis, visualization, dashboards, etc.\nDraft relevant piece(s) of Methods/Results of peer-reviewed manuscripts\n\nFrom 2022-26, have supported 180+ researchers across 17 working groups\n\nOften warranted inclusion as a co-author\n\nOver time, developed insight into what makes groups function best\n\nPlus common team dynamics obstacles and proven solutions to them\n\n\n\n\nFor more details on the kind of support I provide, visit lter.github.io/scicomp"
+    "text": "Lyon & Synthesis\n\nMy role at the LNO is to support working groups, including:\n\nOffer advice on reproducibility, organization, coding, etc.\nCreate & offer workshops & trainings\nWrite & review code for data harmonization, QC, analysis, visualization, dashboards, etc.\nAdvise on appropriate statistical tests and interpret results\nDraft relevant piece(s) of Methods/Results of peer-reviewed manuscripts\n\nFrom 2022-26, have supported 180+ researchers across 17 working groups\n\nOften warranted inclusion as a co-author\n\nOver time, developed insight into what makes groups function best\n\nPlus common team dynamics obstacles and proven solutions to them\n\n\n\n\nFor more details on the kind of support I provide, visit lter.github.io/scicomp"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#working-groups-ecrs",
@@ -658,7 +658,7 @@
     "href": "slides/portfolio_ssecr.html#audience",
     "title": "SSECR: Synthesis Science Course Development",
     "section": "Audience",
-    "text": "Audience\n\n\nCohort #1 (2024-25)\n\n25 students (Master’s / PhD / post-doc)\nWere actively working at an LTER site\nWilling to commit to 3 hours biweekly for 9 months\n\n\nCohort #2 (2026)\n\n27 students (PhD / post-doc)\nActive/past work at long-term site\nWilling to commit to 2 hours weekly for 4 months\n\n\n\nFor both cohorts:\n\nWanted students with some prior research experience\n\nNo requirement for synthesis experience"
+    "text": "Audience\n\n\nCohort #1 (2024-25)\n\n25 students (Master’s / PhD / post-doc)\nWere actively working at an LTER site\nWilling to commit to 3 hours biweekly for 9 months\n\n\nCohort #2 (2026)\n\n29 students (Master’s / PhD / post-doc)\nActive/past work at long-term site\nWilling to commit to 2 hours weekly for 4 months\n\n\n\nFor both cohorts:\n\nWanted students with some prior research experience\n\nNo requirement for synthesis experience"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#audience-cont.",
@@ -668,32 +668,67 @@
     "text": "Audience (cont.)\n\nSSECR is/was offered synchronously (mostly online)\n\nBut we wanted course materials to be free and publicly-available\n\nEach part of course was built to maximize utility for asynchronous learners\n\nWhether or not they were actively involved with the LTER Network\n\nThis ethos shaped several structural elements of the course\n\nIn ways that were & weren’t readily visible to students"
   },
   {
-    "objectID": "slides/portfolio_ssecr.html#technical-approaches",
-    "href": "slides/portfolio_ssecr.html#technical-approaches",
+    "objectID": "slides/portfolio_ssecr.html#development-team",
+    "href": "slides/portfolio_ssecr.html#development-team",
     "title": "SSECR: Synthesis Science Course Development",
-    "section": "Technical Approaches",
-    "text": "Technical Approaches\n\n Git - version control\n Quarto - website development\n GitHub - website hosting, GitHub Action (CI) for website rendering, project management, team coordination\n R - embedded code demos\n Google Drive - internal documentation, course in/outputs"
+    "section": "Development Team",
+    "text": "Development Team\n\n3 course leads: Marty Downs, Nick Lyon, Carrie Kappel\n5 additional design team members\n3 additional contributors (narrow focus on content editing/feedback)\n\n2024 cohort only\n\n19 panelists / guest speakers\n\n2024 cohort only\n\n\n\n\nFor full contributor information, visit lter.github.io/ssecr/instructors"
   },
   {
-    "objectID": "slides/portfolio_ssecr.html#reproducibility-reliability",
-    "href": "slides/portfolio_ssecr.html#reproducibility-reliability",
+    "objectID": "slides/portfolio_ssecr.html#course-development-plan",
+    "href": "slides/portfolio_ssecr.html#course-development-plan",
     "title": "SSECR: Synthesis Science Course Development",
-    "section": "Reproducibility & Reliability",
-    "text": "Reproducibility & Reliability"
+    "section": "Course Development Plan",
+    "text": "Course Development Plan\n\nDefine project management framework for tackling a project of this scope\nScope & draft 14, quasi-independent “modules”\n\nCover fundamental elements of team synthesis science\nSupport synchronous and asychronous learners\n\nPlan a synthesis project facet to complement instructional piece\n\nGather ideas from students and beyond\nFacilitate students in coalescing into teams around actionable, exciting projects"
+  },
+  {
+    "objectID": "slides/portfolio_ssecr.html#module-list",
+    "href": "slides/portfolio_ssecr.html#module-list",
+    "title": "SSECR: Synthesis Science Course Development",
+    "section": "2024 Module List",
+    "text": "2024 Module List\n\n\nTeam Science\n\nTeam Sciences Practices\nInclusive Facilitation\nProject Management\nSupporting Divergent, Emergent, and Convergent Thinking\nAuthorship & Intellectual Credit\nNext Steps & Logic Models\nCommunicating Findings\n\n\nData Science\n\nVersion Control\nReproducibility Best Practicesl\nData Discovery & Managementl\nData Visualization & Explorationl\nData Wranglingl\nAnalysis & Modelingl\nReproducible Reports & Website Creationl\nBonus: Spatial Datal\nBonus: Interactive Apps with Shinyl\n\n\n\n\n Lyon helped design;  Lyon fully designed;  Lyon designed & taught"
+  },
+  {
+    "objectID": "slides/portfolio_ssecr.html#course-development-tools",
+    "href": "slides/portfolio_ssecr.html#course-development-tools",
+    "title": "SSECR: Synthesis Science Course Development",
+    "section": "Course Development Tools",
+    "text": "Course Development Tools\n\n Git - version control\n Quarto - website development\n GitHub - website hosting, continuous integration for website rendering (GitHub Action), project management, team coordination\n R - embedded code demos\n Google Drive - internal documentation, course in/outputs"
+  },
+  {
+    "objectID": "slides/portfolio_ssecr.html#version-control",
+    "href": "slides/portfolio_ssecr.html#version-control",
+    "title": "SSECR: Synthesis Science Course Development",
+    "section": "Version Control",
+    "text": "Version Control\n\nOnboarded team to Git/GitHub use & best practice\n\nEncouraged to adopt Conventional Commits syntax in commit messages\n\nMostly working in main branch\n\nAccessible to largest subset of design team\nBranch + Pull Request for major updates between cohorts\n\nCONTRIBUTING.md for work plan\nNEWS.md + GitHub Releases for DOI (from Zenodo)\n\n\n\nCheck out the primary course repository at github.com/lter/ssecr  For more on Conventional Commits, see here"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#project-management",
     "href": "slides/portfolio_ssecr.html#project-management",
     "title": "SSECR: Synthesis Science Course Development",
     "section": "Project Management",
-    "text": "Project Management"
+    "text": "Project Management\n\nExtensive adoption of GitHub issues and milestones\nFurther organization was enabled by a GitHub project\nTeam used issue metadata (e.g., assignee) to:\n\nDelegate or trade tasks\nDiscuss & document judgment calls\nStandardize pedagogical approach among modules\n\n\n\n\nCheck out SSECR GitHub issues here; #1 nicely aligns with this slide!"
+  },
+  {
+    "objectID": "slides/portfolio_ssecr.html#website-creationmaintenance",
+    "href": "slides/portfolio_ssecr.html#website-creationmaintenance",
+    "title": "SSECR: Synthesis Science Course Development",
+    "section": "Website Creation/Maintenance",
+    "text": "Website Creation/Maintenance\n\nQuarto is a computational notebook system\n\nFrom the makers of RStudio & Positron\nAkin to Jupyter Notebooks, successor to RMarkdown\n\nSupports highly flexible, low learning curve, website creation & maintenance\nCombined with GitHub Action for re-deployment of site on push to main\n\nAllows direct editing of pages in GitHub\n\nEasily supported embedded code chunks for tutorializing code\n\nCool code annation feature within code chunks"
+  },
+  {
+    "objectID": "slides/portfolio_ssecr.html#student-group-support",
+    "href": "slides/portfolio_ssecr.html#student-group-support",
+    "title": "SSECR: Synthesis Science Course Development",
+    "section": "Student Group Support",
+    "text": "Student Group Support\n\nFirst cohort yielded four projects\n\nCarbon Cycling Responses Across Spatiotemporal Scales\nSynchrony of Above & Belowground Responses Across Ecosystems\nDiversity-Stability Relationships\nEffects of Environmental Drivers Across Ecological Scales\n\nI offered similar support as I would to regular working groups\n\nCreate GitHub repository (with strong .gitignore)\nAdvise on organization, reproducibility, statistical approach, etc.\nMore code review, less direct code writing\nOffer tutorials extending beyond course content\n\n\n\n\nFor more on student projects (including team GitHub repositories & websites), check out lter.github.io/ssecr/projects"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#lessons-learned",
     "href": "slides/portfolio_ssecr.html#lessons-learned",
     "title": "SSECR: Synthesis Science Course Development",
     "section": "Lessons Learned",
-    "text": "Lessons Learned"
+    "text": "Lessons Learned\n\nTrust is pre-requisite to serving in a support or teaching role\nProject management slightly over-engineered\nNeeded increased ‘modularity’ within course modules\nParticipant feedback invaluable to process"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#thanks-questions",
