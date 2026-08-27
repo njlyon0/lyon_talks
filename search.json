@@ -612,6 +612,13 @@
     "text": "LTER Network\n \n\n\nNSF-funded\nEstablished in 1980\n26 sites currently in the network\n\n& LTER Network Office (LNO)\n\nThousands of investigators\nHugely productive!\n\n&gt;7000 public datasets\n&gt;17000 journal articles"
   },
   {
+    "objectID": "slides/portfolio_ssecr.html#lter-core-research-areas",
+    "href": "slides/portfolio_ssecr.html#lter-core-research-areas",
+    "title": "SSECR: Synthesis Science Course Development",
+    "section": "LTER Core Research Areas",
+    "text": "LTER Core Research Areas\n\nPrimary Production \nPopulations & Communities \nDisturbance \nOrganic Matter \nInorganic Nutrients \nLand Use/Cover Change \nHuman-Environment Interactions"
+  },
+  {
     "objectID": "slides/portfolio_ssecr.html#lter-synthesis",
     "href": "slides/portfolio_ssecr.html#lter-synthesis",
     "title": "SSECR: Synthesis Science Course Development",
@@ -686,14 +693,14 @@
     "href": "slides/portfolio_ssecr.html#course-development-plan",
     "title": "SSECR: Synthesis Science Course Development",
     "section": "Course Development Plan",
-    "text": "Course Development Plan\n\nDefine project management framework for tackling a project of this scope\nScope & draft 14, quasi-independent “modules”\n\nCover fundamental elements of team synthesis science\nSupport synchronous and asychronous learners\n\nPlan & support student-lead synthesis project facet\n\nFacilitate students in coalescing into teams around actionable, exciting projects"
+    "text": "Course Development Plan\n\nDefine project management framework for tackling a project of this scope\nScope & draft 14, quasi-independent “modules”\n\nCover fundamental elements of team synthesis science\nSupport synchronous and asynchronous learners\n\nPlan & support student-lead synthesis project facet\n\nFacilitate students in coalescing into teams around actionable, exciting projects"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#module-list",
     "href": "slides/portfolio_ssecr.html#module-list",
     "title": "SSECR: Synthesis Science Course Development",
     "section": "2024-25 Module List",
-    "text": "2024-25 Module List\n\n\nTeam Science\n\nTeam Sciences Practices\nInclusive Facilitation\nProject Management\nSupporting Divergent, Emergent, and Convergent Thinking\nAuthorship & Intellectual Credit\nNext Steps & Logic Models\nCommunicating Findings\n\n\nData Science\n\nVersion Control\nReproducibility Best Practicesl\nData Discovery & Managementl\nData Visualization & Explorationl\nData Wranglingl\nAnalysis & Modelingl\nReproducible Reports & Website Creationl\nBonus: Spatial Datal\nBonus: Interactive Apps with Shinyl\n\n\n\n\n Lyon helped design;  Lyon fully designed;  Lyon designed & taught"
+    "text": "2024-25 Module List\n\n\nTeam Science\n\nTeam Sciences Practices\nInclusive Facilitation\nProject Management\nSupporting Divergent, Emergent, and Convergent Thinking\nAuthorship & Intellectual Credit\nNext Steps & Logic Models\nCommunicating Findings\n\n\nData Science\n\nVersion Control\nReproducibility Best Practices\nData Discovery & Management\nData Visualization & Exploration\nData Wrangling\nAnalysis & Modeling\nReproducible Reports & Website Creation\nBonus: Spatial Data\nBonus: Interactive Apps with Shiny\n\n\n\n\n Lyon helped design;  Lyon fully designed;  Lyon designed & taught"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#module-list-1",
@@ -728,7 +735,7 @@
     "href": "slides/portfolio_ssecr.html#website-creationmaintenance",
     "title": "SSECR: Synthesis Science Course Development",
     "section": "Website Creation/Maintenance",
-    "text": "Website Creation/Maintenance\n\nQuarto is a computational notebook system\n\nFrom the makers of RStudio & Positron\nAkin to Jupyter Notebooks, successor to RMarkdown\n\nSupports highly flexible, low learning curve, website creation & maintenance\nCombined with GitHub Action for re-deployment of site on push to main\n\nAllows direct editing of pages in GitHub\n\nEasily supported embedded code chunks for tutorializing code\n\nCool code annation feature within code chunks"
+    "text": "Website Creation/Maintenance\n\nQuarto is a computational notebook system\n\nFrom the makers of RStudio & Positron\nAkin to Jupyter Notebooks, successor to RMarkdown\n\nSupports highly flexible, low learning curve, website creation & maintenance\nCombined with GitHub Action for re-deployment of site on push to main\n\nAllows direct editing of pages in GitHub\n\nEasily supported embedded code chunks for applied tutorials\n\nCool code annotation feature within code chunks"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#student-group-support",
@@ -775,7 +782,7 @@
     "href": "portfolio.html#synthesis-science-course-development",
     "title": "Portfolio Presentations",
     "section": "Synthesis Science Course Development",
-    "text": "Synthesis Science Course Development\nOne of the projects that I am most proud to have worked on is the Long Term Ecological Research Network’s SSECR (Synthesis Skills for Early Career Researchers) course. The most tangible output of this project was the course website (lter.github.io/ssecr), but working on this project gave me the opportunity to work extensively with a large team to create and maintain a wide-reaching website that supported a diverse audience of early career researchers. The technical, interpersonal, and project management challenges associated with this effort were invaluable to my development asa data scientist and I could not be more proud of what our team has produced.\n\n\n Full Screen",
+    "text": "Synthesis Science Course Development\nOne of the projects that I am most proud to have worked on is the Long Term Ecological Research Network’s SSECR (Synthesis Skills for Early Career Researchers) course. The most tangible output of this project was the course website (lter.github.io/ssecr), but working on this project gave me the opportunity to work extensively with a large team to create and maintain a wide-reaching website that supported a diverse audience of early career researchers. The technical, interpersonal, and project management challenges associated with this effort were invaluable to my development as a data scientist and I could not be more proud of what our team has produced.\n\n\n Full Screen",
     "crumbs": [
       "Profile",
       "Audience Categories",
