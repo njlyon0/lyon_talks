@@ -48,7 +48,7 @@ To jump straight to the course content, visit [lter.github.io/ssecr](https://lte
   - \~2-4 / year
 - For LTER, "synthesis" means:
 
-> Bringing together <u>existing data</u> from many sources in order to test novel hypotheses
+> Integrating <u>existing data</u> from many sources in order to test novel hypotheses
 
 - Inclusion of LTER data is required but need not be _all_ LTER data
 - Groups are _immensely_ enthusiastic, curious, and productive
@@ -58,7 +58,7 @@ To jump straight to the course content, visit [lter.github.io/ssecr](https://lte
 ![](images_lter/diagram-group-process.png){fig-align="center" width="65%" alt="The trajectory for group-­based synthesis typically moves from a small leadership group through meetings of various modalities focused on ideation, planning, data discovery, analytical decision-­making, coding, writing/revision and documentation, with each meeting focusing on just a few of these steps. This process is rarely linear and may involve detours, semi-­ independent subgroups and spin-off projects"}
 
 :::{.aside}
-Figure from _[Elmendorf et al. 2026](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70378)_
+Figure from [Elmendorf _et al._ 2026](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70378)
 :::
 
 ## Lyon & Synthesis{.smaller}
@@ -69,14 +69,19 @@ Figure from _[Elmendorf et al. 2026](https://besjournals.onlinelibrary.wiley.com
   - Write & review code for data harmonization, QC, analysis, visualization, dashboards, etc.
   - Advise on appropriate statistical tests and interpret results
   - Draft relevant piece(s) of Methods/Results of peer-reviewed manuscripts
-- From 2022-26, have supported 180+ researchers across 17 working groups
-  - Often warranted inclusion as a co-author
-- Over time, developed insight into what makes groups function best
-  - Plus common team dynamics obstacles and proven solutions to them
 
 :::{.aside}
 For more details on the kind of support I provide, visit [lter.github.io/scicomp](https://lter.github.io/scicomp/)
 :::
+
+## Lyon & Working Groups{.smaller}
+
+- From 2022-26, I have supported 180+ researchers across 17 working groups
+  - Often warranted inclusion as a co-author on peer-reviewed papers, datasets, and code products
+- Over time, developed insight into what makes groups function best
+  - Plus common team dynamics obstacles and proven solutions to them
+- Began to offer both technical support and interpersonal support
+  - E.g., discussing intellectual credit policies, navigating within-team conflict, facilitation of tech-adjacent discussions
 
 ## Working Groups & ECRs{.smaller}
 
@@ -84,19 +89,19 @@ For more details on the kind of support I provide, visit [lter.github.io/scicomp
   - Typically doctoral students and post-docs
   - Sometimes Master's and undergraduate students!
 - ECRs get a _ton_ out of participating
-  - Networking, leadership opportunities, publications, job opportunities, etc.
+  - E.g., networking, leadership opportunities, publications, job opportunities
 - Groups get a lot out of including ECRs as well!
-  - Novel analytical methods, new perspectives, coding/technical literacy
+  - E.g., novel analytical methods, new perspectives, coding/technical literacy
 
 ## Synthesis Training & ECRs{.smaller}
 
 - ECR demand for synthesis training **_far_** outstrips working group capacity
-- Inspired development of a course to provide these skills
+- Inspired development of a course to provide this training
   - <u>S</u>ynthesis <u>S</u>kills for <u>E</u>arly <u>C</u>areer <u>R</u>esearchers (SSECR)
-- SSECR aims to train ECRs in needed technical _and_ interpersonal skills skills
+- SSECR aims to train ECRs in needed technical _and_ interpersonal skills
   - Synthesis science is inherently collaborative 
   - ECRs frequently indicated they weren't formally trained in either sphere
-- Timed to leave students well-prepared to apply for LNO working group funding
+- Timed to leave students well-prepared to apply for LTER working group funding
 
 ## SSECR & LTER Strategic Plan
 
@@ -134,12 +139,12 @@ For both cohorts:
 - Wanted students with some prior research experience
   - No requirement for _synthesis_ experience
 
-## Audience (cont.){.smaller}
+## SSECR Modality{.smaller}
 
 - SSECR is/was offered synchronously (mostly online)
-  - _But_ we wanted course materials to be free and publicly-available
-- Each part of course was built to maximize utility for asynchronous learners
-  - Whether or not they were actively involved with the LTER Network
+  - _But_, we wanted course materials to be free and publicly-available
+- Each part was built to maximize utility for asynchronous learners
+  - Regardless of LTER Network connection
 - This ethos shaped several structural elements of the course
   - In ways that were & weren't readily visible to students
 
@@ -147,10 +152,12 @@ For both cohorts:
 
 - 3 course leads: Marty Downs, Nick Lyon, Carrie Kappel
 - 5 additional design team members
-- 3 additional contributors (narrow focus on content editing/feedback)
+- 3 additional contributors (narrower focus on content editing/feedback)
   - 2024 cohort only
+  - TBD for 2026 cohort
 - 19 panelists / guest speakers
-  - 2024 cohort only
+  - 2024-25 cohort only
+  - TBD for 2026 cohort
 
 :::{.aside}
 
@@ -163,11 +170,10 @@ For full contributor information, visit [lter.github.io/ssecr/instructors](https
 2. Scope & draft 14, quasi-independent "modules"
     - Cover fundamental elements of team synthesis science
     - Support synchronous and asychronous learners
-3. Plan a synthesis project facet to complement instructional piece
-    - Gather ideas from students and beyond
+3. Plan & support student-lead synthesis project facet
     - Facilitate students in coalescing into teams around actionable, exciting projects
 
-## 2024 Module List{.smaller}
+## 2024-25 Module List{.smaller}
 
 ::::{.columns}
 :::{.column}
@@ -203,6 +209,22 @@ For full contributor information, visit [lter.github.io/ssecr/instructors](https
 {{< fa star-half >}} Lyon helped design; {{< fa star-half-stroke >}} Lyon fully designed; {{< fa solid star >}} Lyon designed & taught
 :::
 
+## 2026 Module List{.smaller}
+
+- Move away from data vs. team science dichotomy
+  - _Massive_ re-factoring effort
+  - Created fork before refactoring to preserve live website of 2024 version
+- Still 14 modules but each features a blend of skills
+  - At least one team sci and one data sci instructor each
+- 2026 cohort begins 9/10 so topics within each module may shift
+  - Refactored site to make module links stable even when content changes
+
+:::{.aside}
+
+For a granular view of what changed between cohorts, see [github.com/lter/ssecr/pull/68](https://github.com/lter/ssecr/pull/68) <br>
+To check out the 2024 version, visit [lter.github.io/ssecr-2024](https://lter.github.io/ssecr-2024/)
+:::
+
 ## Course Development Tools{.smaller}
 
 - {{< fa brands git-alt >}} [Git](https://git-scm.com/) - version control
@@ -213,7 +235,7 @@ For full contributor information, visit [lter.github.io/ssecr/instructors](https
 
 ## Version Control{.smaller}
 
-- Onboarded team to Git/GitHub use & best practice
+- Onboarded design team to Git/GitHub use & best practice
   - Encouraged to adopt [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) syntax in commit messages
 - Mostly working in `main` branch
   - Accessible to largest subset of design team
@@ -270,12 +292,42 @@ Check out SSECR GitHub issues [here](https://github.com/lter/ssecr/issues); [#1]
 For more on student projects (including team GitHub repositories & websites), check out [lter.github.io/ssecr/projects](https://lter.github.io/ssecr/projects.html)
 :::
 
+## Student Group Outcomes{.smaller}
+
+1. <u>Increased student confidence and competence with team synthesis</u>
+2. Adoption of version control / reproducibility best practices into non-synthesis work
+3. Strong within-cohort sense of community
+4. Several peer-reviewed papers in progress
+5. One currently-funded [LTER working group](https://lternet.edu/working-groups/integrating-above-and-belowground-community-data-to-understand-ecosystem-temporal-dynamics-and-responses-to-global-change/)
+
 ## Lessons Learned{.smaller}
 
-- <u>Trust is pre-requisite to serving in a support or teaching role</u>
-- Project management slightly over-engineered
+::::{.columns}
+:::{.column}
+### Technical
+
+- Project management schema slightly over-engineered
 - Needed increased 'modularity' within course modules
+- Needed more discussion of AI (esp. generative AI)
+  - Guiding principles rather than specific (often quickly-superseded) tools
+
+:::
+:::{.column}
+### Interpersonal
+
+- Mutual student-teacher trust was pre-requisite to course success
+- Should have paid more attention to design team capacity & availability
+  - Could increase emphasis on reproducible, low-friction contribution methods
 - Participant feedback _invaluable_ to process
+
+:::
+::::
+
+:::{.aside}
+
+(Hopefully not ironic to separate this slide into a dichotomy that SSECR tries to avoid {{< fa face-grin-beam-sweat >}})
+:::
+
 
 ## [Thanks! Questions?]{.cream} {.smaller background-image="images_general/pic-flea-beetle.jpg" alt="Photo of a pigweed flea beetle with wings spead, about to take flight"}
 
