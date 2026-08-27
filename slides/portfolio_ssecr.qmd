@@ -42,6 +42,16 @@ To jump straight to the course content, visit [lter.github.io/ssecr](https://lte
   - \>7000 public datasets
   - \>17000 journal articles
 
+## LTER Core Research Areas{.smaller}
+
+- Primary Production {{< fa seedling >}}
+- Populations & Communities {{< fa bugs >}}
+- Disturbance {{< fa tornado >}}
+- Organic Matter {{< fa poo >}}
+- Inorganic Nutrients {{< fa flask >}}
+- Land Use/Cover Change {{< fa sun-plant-wilt >}}
+- Human-Environment Interactions {{< fa industry >}}
+
 ## LTER & Synthesis{.smaller}
 
 - LTER Network Office funds synthesis working groups
