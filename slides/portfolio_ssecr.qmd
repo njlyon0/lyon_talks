@@ -169,7 +169,7 @@ For full contributor information, visit [lter.github.io/ssecr/instructors](https
 1. Define project management framework for tackling a project of this scope
 2. Scope & draft 14, quasi-independent "modules"
     - Cover fundamental elements of team synthesis science
-    - Support synchronous and asychronous learners
+    - Support synchronous and asynchronous learners
 3. Plan & support student-lead synthesis project facet
     - Facilitate students in coalescing into teams around actionable, exciting projects
 
@@ -192,14 +192,14 @@ For full contributor information, visit [lter.github.io/ssecr/instructors](https
 ### Data Science
 
 - Version Control^{{< fa solid star >}}^
-- Reproducibility Best Practicesl^{{< fa solid star >}}^
-- Data Discovery & Managementl^{{< fa star-half-stroke >}}^
-- Data Visualization & Explorationl^{{< fa solid star >}}^
-- Data Wranglingl^{{< fa solid star >}}^
-- Analysis & Modelingl^{{< fa solid star >}}^
-- Reproducible Reports & Website Creationl^{{< fa solid star >}}^
-- _Bonus:_ Spatial Datal^{{< fa star-half-stroke >}}^
-- _Bonus:_ Interactive Apps with Shinyl^{{< fa star-half-stroke >}}^
+- Reproducibility Best Practices^{{< fa solid star >}}^
+- Data Discovery & Management^{{< fa star-half-stroke >}}^
+- Data Visualization & Exploration^{{< fa solid star >}}^
+- Data Wrangling^{{< fa solid star >}}^
+- Analysis & Modeling^{{< fa solid star >}}^
+- Reproducible Reports & Website Creation^{{< fa solid star >}}^
+- _Bonus:_ Spatial Data^{{< fa star-half-stroke >}}^
+- _Bonus:_ Interactive Apps with Shiny^{{< fa star-half-stroke >}}^
 
 :::
 ::::
@@ -271,8 +271,8 @@ Check out SSECR GitHub issues [here](https://github.com/lter/ssecr/issues); [#1]
 - Supports highly flexible, low learning curve, website creation & maintenance
 - Combined with GitHub Action for re-deployment of site on push to `main`
   - Allows direct editing of pages in GitHub
-- Easily supported embedded code chunks for tutorializing code
-  - Cool [code annation feature](https://quarto.org/docs/authoring/code-annotation.html) within code chunks
+- Easily supported embedded code chunks for applied tutorials
+  - Cool [code annotation feature](https://quarto.org/docs/authoring/code-annotation.html) within code chunks
 
 ## Student Group Support{.smaller}
 
