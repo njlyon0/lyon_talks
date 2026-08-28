@@ -15,7 +15,7 @@ format:
 
 ## Outline
 
-- [<u>L</u>ong <u>T</u>erm <u>E</u>cological <u>R</u>esearch Network Background]{.edu-purple}
+- [**L**ong **T**erm **E**cological **R**esearch Network Background]{.edu-purple}
 - [Synthesis Course Motivation]{.edu-pink}
 - [Strategic Value & Audience]{.edu-blue}
 - [Development Approach]{.edu-orange}
@@ -41,7 +41,7 @@ To check out the course content, visit [lter.github.io/ssecr](https://lter.githu
 . . . 
 
 - 26 sites currently in the network
-  - & <u>L</u>TER <u>N</u>etwork <u>O</u>ffice
+  - & **L**TER **N**etwork **O**ffice
 
 . . . 
 
@@ -138,7 +138,7 @@ For more details on data scientist support of working groups, visit [lter.github
 
 ## [Working Groups & ECRs]{.edu-pink}{.smaller}
 
-- Nearly all groups include <u>e</u>arly <u>c</u>areer <u>r</u>esearchers
+- Nearly all groups include **e**arly **c**areer **r**esearchers
   - Typically graduate students and post-docs
   - Sometimes undergraduates!
 
@@ -158,7 +158,7 @@ For more details on data scientist support of working groups, visit [lter.github
 
 . . . 
 
-- Inspired creation of a course: <u>S</u>ynthesis <u>S</u>kills for <u>E</u>arly <u>C</u>areer <u>R</u>esearchers
+- Inspired creation of a course: **S**ynthesis **S**kills for **E**arly **C**areer **R**esearchers
 
 . . . 
 
@@ -343,7 +343,7 @@ For a granular view of what changed between cohorts, see [github.com/lter/ssecr/
 
 . . .
 
-- No specific required <u>i</u>ntegrated <u>d</u>evelopment <u>e</u>nvironment for instructors
+- No specific required **i**ntegrated **d**evelopment **e**nvironment for instructors
   - Most used [Positron](https://positron.posit.co/), [VS Code](https://code.visualstudio.com/), or [RStudio](https://posit.co/products/open-source/rstudio)
 
 ## [Version Control]{.edu-orange}{.smaller}
@@ -435,7 +435,7 @@ For more on student projects (including team GitHub repositories & websites), ch
 
 . . . 
 
-1. <u>Increased student skill and confidence with team synthesis</u>
+1. **Increased student skill and confidence with team synthesis**
 
 . . . 
 
