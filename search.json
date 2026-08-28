@@ -600,168 +600,168 @@
   {
     "objectID": "slides/portfolio_ssecr.html#outline",
     "href": "slides/portfolio_ssecr.html#outline",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Outline",
-    "text": "Outline\n\nLong Term Ecological Research (LTER) Network Background\nSynthesis Course Motivation\nAudience & Strategic Value\nTechnical Approaches\nReproducibility & Reliability\nLessons Learned\n\n\n\nTo jump straight to the course content, visit lter.github.io/ssecr"
+    "text": "Outline\n\nLong Term Ecological Research Network Background\nSynthesis Course Motivation\nStrategic Value & Audience\nDevelopment Approach\nLessons Learned\n\n\n\nTo check out the course content, visit lter.github.io/ssecr."
   },
   {
     "objectID": "slides/portfolio_ssecr.html#lter-network",
     "href": "slides/portfolio_ssecr.html#lter-network",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "LTER Network",
-    "text": "LTER Network\n \n\n\nNSF-funded\nEstablished in 1980\n26 sites currently in the network\n\n& LTER Network Office (LNO)\n\nThousands of investigators\nHugely productive!\n\n&gt;7000 public datasets\n&gt;17000 journal articles"
+    "text": "LTER Network\n \n\n\nNSF-funded\n\n\n\nEstablished in 1980\n\n\n\n\n26 sites currently in the network\n\n& LTER Network Office\n\n\n\n\n\nThousands of investigators\n\n\n\n\nHugely productive!\n\n&gt;7,000 public datasets\n&gt;17,000 journal articles"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#lter-core-research-areas",
     "href": "slides/portfolio_ssecr.html#lter-core-research-areas",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "LTER Core Research Areas",
-    "text": "LTER Core Research Areas\n\nPrimary Production \nPopulations & Communities \nDisturbance \nOrganic Matter \nInorganic Nutrients \nLand Use/Cover Change \nHuman-Environment Interactions"
+    "text": "LTER Core Research Areas\n\n\nPrimary Production \nPopulations & Communities \nDisturbance \nOrganic Matter \nInorganic Nutrients \nLand Use/Cover Change \nHuman-Environment Interactions"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#lter-synthesis",
     "href": "slides/portfolio_ssecr.html#lter-synthesis",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "LTER & Synthesis",
-    "text": "LTER & Synthesis\n\nLTER Network Office funds synthesis working groups\n\n~2-4 / year\n\nFor LTER, “synthesis” means:\n\n\nIntegrating existing data from many sources in order to test novel hypotheses\n\n\nInclusion of LTER data is required but need not be all LTER data\nGroups are immensely enthusiastic, curious, and productive"
+    "text": "LTER & Synthesis\n\nLNO funds synthesis working groups\n\n~2-4 / year\n\n\n\n\nFor LTER, “synthesis” means:\n\n\nIntegrating existing data from many sources in order to test novel hypotheses\n\n\n\n\nSome (not all) working group data must be from LTER sites\n\n\n\n\nGroups are immensely enthusiastic, curious, and productive"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#working-group-process",
     "href": "slides/portfolio_ssecr.html#working-group-process",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Working Group Process",
-    "text": "Working Group Process\n\n\n\n\n\n\n\nFigure from Elmendorf et al. 2026"
+    "text": "Working Group Process\n\n\n\n\n\n\n\nFigure from Elmendorf et al. 2026."
   },
   {
-    "objectID": "slides/portfolio_ssecr.html#lyon-synthesis",
-    "href": "slides/portfolio_ssecr.html#lyon-synthesis",
-    "title": "SSECR: Synthesis Science Course Development",
-    "section": "Lyon & Synthesis",
-    "text": "Lyon & Synthesis\n\nMy role at the LNO is to support working groups, including:\n\nOffer advice on reproducibility, organization, coding, etc.\nCreate & offer workshops & trainings\nWrite & review code for data harmonization, QC, analysis, visualization, dashboards, etc.\nAdvise on appropriate statistical tests and interpret results\nDraft relevant piece(s) of Methods/Results of peer-reviewed manuscripts\n\n\n\n\nFor more details on the kind of support I provide, visit lter.github.io/scicomp"
+    "objectID": "slides/portfolio_ssecr.html#working-group-support",
+    "href": "slides/portfolio_ssecr.html#working-group-support",
+    "title": "Synthesis Science Course Development",
+    "section": "Working Group Support",
+    "text": "Working Group Support\n\nLNO data scientist role is to support working groups\n\n\n\nOffer advice on reproducibility, organization, coding, etc.\n\n\n\n\nCreate & offer workshops & trainings\n\n\n\n\nWrite/review code for data harmonization, QC, analysis, visualization, dashboards, etc.\n\n\n\n\nAdvise on appropriate statistical tests and interpret results\n\n\n\n\nDraft relevant pieces of peer-reviewed manuscripts\n\n\n\n\nFor more details on data scientist support of working groups, visit lter.github.io/scicomp."
   },
   {
     "objectID": "slides/portfolio_ssecr.html#lyon-working-groups",
     "href": "slides/portfolio_ssecr.html#lyon-working-groups",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Lyon & Working Groups",
-    "text": "Lyon & Working Groups\n\nFrom 2022-26, I have supported 180+ researchers across 17 working groups\n\nOften warranted inclusion as a co-author on peer-reviewed papers, datasets, and code products\n\nOver time, developed insight into what makes groups function best\n\nPlus common team dynamics obstacles and proven solutions to them\n\nBegan to offer both technical support and interpersonal support\n\nE.g., discussing intellectual credit policies, navigating within-team conflict, facilitation of tech-adjacent discussions"
+    "text": "Lyon & Working Groups\n\nFrom 2022-26, I supported 180+ researchers across 17 working groups\n\nOften warranted inclusion as a co-author\n\n\n\n\nOver time, developed insight into human dimension\n\nActions happy/successful groups take to remain so\nTeam dynamics obstacles and how to solve them\n\n\n\n\n\nNow offer interpersonal support in addition to data science services\n\nE.g., discussing intellectual credit policies, navigating within-team conflict, facilitation of tech-adjacent discussions"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#working-groups-ecrs",
     "href": "slides/portfolio_ssecr.html#working-groups-ecrs",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Working Groups & ECRs",
-    "text": "Working Groups & ECRs\n\nNearly all groups include early career researchers (ECRs)\n\nTypically doctoral students and post-docs\nSometimes Master’s and undergraduate students!\n\nECRs get a ton out of participating\n\nE.g., networking, leadership opportunities, publications, job opportunities\n\nGroups get a lot out of including ECRs as well!\n\nE.g., novel analytical methods, new perspectives, coding/technical literacy"
+    "text": "Working Groups & ECRs\n\nNearly all groups include early career researchers\n\nTypically graduate students and post-docs\nSometimes undergraduates!\n\n\n\n\nECRs get a ton out of participating\n\nE.g., networking, leadership opportunities, publications, job opportunities\n\n\n\n\n\nGroups get a lot out of including ECRs as well!\n\nE.g., novel analytical methods, new perspectives, coding/technical literacy"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#synthesis-training-ecrs",
     "href": "slides/portfolio_ssecr.html#synthesis-training-ecrs",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Synthesis Training & ECRs",
-    "text": "Synthesis Training & ECRs\n\nECR demand for synthesis training far outstrips working group capacity\nInspired development of a course to provide this training\n\nSynthesis Skills for Early Career Researchers (SSECR)\n\nSSECR aims to train ECRs in needed technical and interpersonal skills\n\nSynthesis science is inherently collaborative\nECRs frequently indicated they weren’t formally trained in either sphere\n\nTimed to leave students well-prepared to apply for LTER working group funding"
+    "text": "Synthesis Training & ECRs\n\nECR demand for synthesis training far outstrips working group capacity\n\n\n\nInspired creation of a course: Synthesis Skills for Early Career Researchers\n\n\n\n\nSSECR aims to train ECRs in needed technical and interpersonal skills\n\nSynthesis science is inherently collaborative\nECRs frequently indicated they weren’t formally trained in either sphere\n\n\n\n\n\nTimed to leave students well-prepared to apply for LTER working group funding\n\nScoped to be useful beyond LTER format of working groups"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#ssecr-lter-strategic-plan",
     "href": "slides/portfolio_ssecr.html#ssecr-lter-strategic-plan",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "SSECR & LTER Strategic Plan",
     "text": "SSECR & LTER Strategic Plan"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#audience",
     "href": "slides/portfolio_ssecr.html#audience",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Audience",
-    "text": "Audience\n\n\nCohort #1 (2024-25)\n\n25 students (Master’s / PhD / post-doc)\nWere actively working at an LTER site\nWilling to commit to 3 hours biweekly for 9 months\n\n\nCohort #2 (2026)\n\n29 students (Master’s / PhD / post-doc)\nActive/past work at long-term site\nWilling to commit to 2 hours weekly for 4 months\n\n\n\nFor both cohorts:\n\nWanted students with some prior research experience\n\nNo requirement for synthesis experience"
+    "text": "Audience\n\n\nCohort #1 (2024-25)\n\n\n25 students (Master’s / PhD / post-doc)\nWere actively working at an LTER site\nCommit to 3 hours biweekly for 9 months\n\n\n\nCohort #2 (2026)\n\n\n29 students (Master’s / PhD / post-doc)\nActive/past work at long-term site\nCommit to 2 hours weekly for 4 months\n\n\n\n\n\n\nWanted students with some prior research experience\n\nNo requirement for synthesis experience"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#ssecr-modality",
     "href": "slides/portfolio_ssecr.html#ssecr-modality",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "SSECR Modality",
-    "text": "SSECR Modality\n\nSSECR is/was offered synchronously (mostly online)\n\nBut, we wanted course materials to be free and publicly-available\n\nEach part was built to maximize utility for asynchronous learners\n\nRegardless of LTER Network connection\n\nThis ethos shaped several structural elements of the course\n\nIn ways that were & weren’t readily visible to students"
+    "text": "SSECR Modality\n\nSSECR is/was offered synchronously (mostly online)\n\nBut, having materials be free and publicly-available was a priority\n\n\n\n\nBuilt to maximize utility for asynchronous & synchronous learners\n\nRegardless of LTER Network connection\n\n\n\n\n\nThis ethos shaped several structural elements of the course"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#development-team",
     "href": "slides/portfolio_ssecr.html#development-team",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Development Team",
-    "text": "Development Team\n\n3 course leads: Marty Downs, Nick Lyon, Carrie Kappel\n5 additional design team members\n3 additional contributors (narrower focus on content editing/feedback)\n\n2024 cohort only\nTBD for 2026 cohort\n\n19 panelists / guest speakers\n\n2024-25 cohort only\nTBD for 2026 cohort\n\n\n\n\nFor full contributor information, visit lter.github.io/ssecr/instructors"
+    "text": "Development Team\n\n3 course leads: Marty Downs, Carrie Kappel, Nick Lyon\n\n\n\n5 additional design team members\n\n\n\n\n3 additional contributors (narrower focus on content editing/feedback)\n\n\n\n\n19 panelists / guest speakers\n\n\n\n\nAdditional contributors & panelists/guest numbers from 2024-25 cohort only; TBD for 2026.  For full contributor information, visit lter.github.io/ssecr/instructors."
   },
   {
     "objectID": "slides/portfolio_ssecr.html#course-development-plan",
     "href": "slides/portfolio_ssecr.html#course-development-plan",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Course Development Plan",
-    "text": "Course Development Plan\n\nDefine project management framework for tackling a project of this scope\nScope & draft 14, quasi-independent “modules”\n\nCover fundamental elements of team synthesis science\nSupport synchronous and asynchronous learners\n\nPlan & support student-lead synthesis project facet\n\nFacilitate students in coalescing into teams around actionable, exciting projects"
+    "text": "Course Development Plan\n\nDefine project management framework for tackling a project of this scope\n\n\n\nScope & draft 14, quasi-independent “modules”\n\nCover fundamental elements of team-based synthesis science\n\n\n\n\n\nPlan & support student-lead synthesis projects\n\nFacilitate students in coalescing into teams around actionable, exciting projects"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#module-list",
     "href": "slides/portfolio_ssecr.html#module-list",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "2024-25 Module List",
-    "text": "2024-25 Module List\n\n\nTeam Science\n\nTeam Sciences Practices\nInclusive Facilitation\nProject Management\nSupporting Divergent, Emergent, and Convergent Thinking\nAuthorship & Intellectual Credit\nNext Steps & Logic Models\nCommunicating Findings\n\n\nData Science\n\nVersion Control\nReproducibility Best Practices\nData Discovery & Management\nData Visualization & Exploration\nData Wrangling\nAnalysis & Modeling\nReproducible Reports & Website Creation\nBonus: Spatial Data\nBonus: Interactive Apps with Shiny\n\n\n\n\n Lyon helped design;  Lyon fully designed;  Lyon designed & taught"
+    "text": "2024-25 Module List\n\n\nTeam Science\n\n\nTeam Sciences Practices\nInclusive Facilitation\nProject Management\nSupporting Divergent, Emergent, and Convergent Thinking\nAuthorship & Intellectual Credit\nNext Steps & Logic Models\nCommunicating Findings\n\n\n\nData Science\n\n\nVersion Control\nReproducibility Best Practices\nData Discovery & Management\nData Visualization & Exploration\nData Wrangling\nAnalysis & Modeling\nNotebooks & Website Creation\nBonus: Spatial Data\nBonus: Interactive Apps with Shiny\n\n\n\n\n\n Lyon helped design;  Lyon fully designed;  Lyon designed & taught."
   },
   {
     "objectID": "slides/portfolio_ssecr.html#module-list-1",
     "href": "slides/portfolio_ssecr.html#module-list-1",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "2026 Module List",
-    "text": "2026 Module List\n\nMove away from data vs. team science dichotomy\n\nMassive re-factoring effort\nCreated fork before refactoring to preserve live website of 2024 version\n\nStill 14 modules but each features a blend of skills\n\nAt least one team sci and one data sci instructor each\n\n2026 cohort begins 9/10 so topics within each module may shift\n\nRefactored site to make module links stable even when content changes\n\n\n\n\nFor a granular view of what changed between cohorts, see github.com/lter/ssecr/pull/68  To check out the 2024 version, visit lter.github.io/ssecr-2024"
+    "text": "2026 Module List\n\nMove away from data vs. team science dichotomy\n\nMassive refactoring effort\nForked before editing to preserve live 2024 version\n\n\n\n\nStill 14 modules but each features a blend of skills\n\nTeam & data science instructors paired for each\n\n\n\n\n\nWhile refactoring, also changed structure to increase course link stability\n\n\n\n\nTo check out the 2024 version, visit lter.github.io/ssecr-2024.  For a granular view of what changed between cohorts, see github.com/lter/ssecr/pull/68."
   },
   {
-    "objectID": "slides/portfolio_ssecr.html#course-development-tools",
-    "href": "slides/portfolio_ssecr.html#course-development-tools",
-    "title": "SSECR: Synthesis Science Course Development",
-    "section": "Course Development Tools",
-    "text": "Course Development Tools\n\n Git - version control\n Quarto - website development\n GitHub - website hosting, continuous integration for website rendering (GitHub Action), project management, team coordination\n R - embedded code demos\n Google Drive - internal documentation, course in/outputs"
+    "objectID": "slides/portfolio_ssecr.html#development-tool-overview",
+    "href": "slides/portfolio_ssecr.html#development-tool-overview",
+    "title": "Synthesis Science Course Development",
+    "section": "Development Tool Overview",
+    "text": "Development Tool Overview\n\n\n Git - version control\n\n\n\n\n Quarto - website development\n\n\n\n\n GitHub - website hosting, continuous integration for website rendering (GitHub Actions), project management, team coordination\n\n\n\n\n R - embedded code demos\n\n\n\n\n Google Drive - internal documentation, course in/outputs\n\n\n\n\nNo specific required integrated development environment for instructors\n\nMost used Positron, VS Code, or RStudio"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#version-control",
     "href": "slides/portfolio_ssecr.html#version-control",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Version Control",
-    "text": "Version Control\n\nOnboarded design team to Git/GitHub use & best practice\n\nEncouraged to adopt Conventional Commits syntax in commit messages\n\nMostly working in main branch\n\nAccessible to largest subset of design team\nBranch + Pull Request for major updates between cohorts\n\nCONTRIBUTING.md for work plan\nNEWS.md + GitHub Releases for DOI (from Zenodo)\n\n\n\nCheck out the primary course repository at github.com/lter/ssecr  For more on Conventional Commits, see here"
+    "text": "Version Control\n\nOnboarded design team to Git/GitHub use & best practice\n\nEncouraged to adopt Conventional Commits-style messages\n\n\n\n\nMostly working in main branch\n\nAccessible to largest subset of design team\nBranch + Pull Request for major updates\n\n\n\n\n\nCONTRIBUTING.md for collaboration plan\n\n\n\n\nNEWS.md + GitHub Releases for DOI (from Zenodo)\n\n\n\n\nCheck out the primary course repository at github.com/lter/ssecr.  For more on Conventional Commits, see here."
   },
   {
     "objectID": "slides/portfolio_ssecr.html#project-management",
     "href": "slides/portfolio_ssecr.html#project-management",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Project Management",
-    "text": "Project Management\n\nExtensive adoption of GitHub issues and milestones\nFurther organization was enabled by a GitHub project\nTeam used issue metadata (e.g., assignee) to:\n\nDelegate or trade tasks\nDiscuss & document judgment calls\nStandardize pedagogical approach among modules\n\n\n\n\nCheck out SSECR GitHub issues here; #1 nicely aligns with this slide!"
+    "text": "Project Management\n\nExtensive adoption of GitHub issues and milestones\n\n\n\nFurther organization enabled by a GitHub project\n\n\n\n\nTeam used issues & issue metadata to:\n\nDelegate or trade tasks\nDiscuss & document judgment calls\nStandardize pedagogical approach among modules\nStandardize format elements among modules\n\n\n\n\n\nCheck out SSECR GitHub issues here; #1 nicely aligns with this slide!"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#website-creationmaintenance",
     "href": "slides/portfolio_ssecr.html#website-creationmaintenance",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Website Creation/Maintenance",
-    "text": "Website Creation/Maintenance\n\nQuarto is a computational notebook system\n\nFrom the makers of RStudio & Positron\nAkin to Jupyter Notebooks, successor to RMarkdown\n\nSupports highly flexible, low learning curve, website creation & maintenance\nCombined with GitHub Action for re-deployment of site on push to main\n\nAllows direct editing of pages in GitHub\n\nEasily supported embedded code chunks for applied tutorials\n\nCool code annotation feature within code chunks"
+    "text": "Website Creation/Maintenance\n\nQuarto is a computational notebook system\n\nFrom makers of Positron; successor to RMarkdown\nAkin to Jupyter Notebooks\n\n\n\n\nSupports highly flexible website design\n\nLow learning curve\n\n\n\n\n\nCombined with GitHub Action for re-deployment of site\n\nAllows direct editing of pages in GitHub\n\n\n\n\n\nEasily supports embedded code chunks for applied tutorials\n\nCool code annotation features within code chunks"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#student-group-support",
     "href": "slides/portfolio_ssecr.html#student-group-support",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Student Group Support",
-    "text": "Student Group Support\n\nFirst cohort yielded four projects\n\nCarbon Cycling Responses Across Spatiotemporal Scales\nSynchrony of Above & Belowground Responses Across Ecosystems\nDiversity-Stability Relationships\nEffects of Environmental Drivers Across Ecological Scales\n\nI offered similar support as I would to regular working groups\n\nCreate GitHub repository (with strong .gitignore)\nAdvise on organization, reproducibility, statistical approach, etc.\nMore code review, less direct code writing\nOffer tutorials extending beyond course content\n\n\n\n\nFor more on student projects (including team GitHub repositories & websites), check out lter.github.io/ssecr/projects"
+    "text": "Student Group Support\n\nFirst cohort yielded four projects\n\nCarbon Cycling Responses Across Spatiotemporal Scales\nSynchrony of Above & Belowground Responses Across Ecosystems\nDiversity-Stability Relationships\nEffects of Environmental Drivers Across Ecological Scales\n\n\n\n\nOffered working group-level support\n\nCreate GitHub repository (with custom .gitignore)\nAdvise on organization, reproducibility, statistical approach, etc.\nMore code review, less direct code writing\nOffer tutorials extending beyond course content\n\n\n\n\n\nFor more on student projects (including team GitHub repositories & websites), check out lter.github.io/ssecr/projects."
   },
   {
     "objectID": "slides/portfolio_ssecr.html#student-group-outcomes",
     "href": "slides/portfolio_ssecr.html#student-group-outcomes",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Student Group Outcomes",
-    "text": "Student Group Outcomes\n\nIncreased student confidence and competence with team synthesis\nAdoption of version control / reproducibility best practices into non-synthesis work\nStrong within-cohort sense of community\nSeveral peer-reviewed papers in progress\nOne currently-funded LTER working group"
+    "text": "Student Group Outcomes\n\n\nIncreased student skill and confidence with team synthesis\n\n\n\n\nAdoption of version control / reproducibility best practices into non-synthesis work\n\n\n\n\nStrong within-cohort sense of community\n\n\n\n\nSeveral peer-reviewed papers in progress\n\n\n\n\nOne currently-funded LTER working group (so far!)"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#lessons-learned",
     "href": "slides/portfolio_ssecr.html#lessons-learned",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Lessons Learned",
     "text": "Lessons Learned\n\n\nTechnical\n\nProject management schema slightly over-engineered\nNeeded increased ‘modularity’ within course modules\nNeeded more discussion of AI (esp. generative AI)\n\nGuiding principles rather than specific (often quickly-superseded) tools\n\n\n\nInterpersonal\n\nMutual student-teacher trust was pre-requisite to course success\nShould have paid more attention to design team capacity & availability\n\nCould increase emphasis on reproducible, low-friction contribution methods\n\nParticipant feedback invaluable to process\n\n\n\n\n(Hopefully not ironic to separate this slide into a dichotomy that SSECR tries to avoid )"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#thanks-questions",
     "href": "slides/portfolio_ssecr.html#thanks-questions",
-    "title": "SSECR: Synthesis Science Course Development",
+    "title": "Synthesis Science Course Development",
     "section": "Thanks! Questions?",
     "text": "Thanks! Questions?\n\n\n\n\n\nPhoto credit: Nick J Lyon"
   },
