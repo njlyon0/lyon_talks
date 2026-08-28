@@ -1,5 +1,5 @@
 ---
-title: "SSECR: Synthesis Science Course Development"
+title: "Synthesis Science Course Development"
 author: "Nick J Lyon"
 engine: knitr
 format: 
@@ -15,34 +15,47 @@ format:
 
 ## Outline
 
-- Long Term Ecological Research (LTER) Network Background
-- Synthesis Course Motivation
-- Audience & Strategic Value
-- Technical Approaches
-- Reproducibility & Reliability
-- Lessons Learned
+- [<u>L</u>ong <u>T</u>erm <u>E</u>cological <u>R</u>esearch Network Background]{.edu-purple}
+- [Synthesis Course Motivation]{.edu-pink}
+- [Strategic Value & Audience]{.edu-blue}
+- [Development Approach]{.edu-orange}
+- [Lessons Learned]{.edu-gold}
 
 :::{.aside}
-To jump straight to the course content, visit [lter.github.io/ssecr](https://lter.github.io/ssecr/)
+To check out the course content, visit [lter.github.io/ssecr](https://lter.github.io/ssecr/).
 :::
 
-## LTER Network{.smaller}
+## [LTER Network]{.edu-purple}{.smaller}
 
 ![](images_lter/logo-lter.png){.absolute alt="Long Term Ecological Research (LTER) Network logo" top=-21 left=1000 width="10%"}
 ![](images_lter/logo-nsf.png){.absolute alt="National Science Foundation (NSF) logo" top=85 left=1000 width="10%"}
 
 ![](images_lter/map-lter-sites.png){.absolute top=40 left=550 width="38%" alt="Map of the sites in the LTER Network as of August 2026"}
 
-- NSF-funded
-- Established in 1980
-- 26 sites currently in the network
-  - & LTER Network Office (LNO)
-- Thousands of investigators
-- **Hugely** productive!
-  - \>7000 public datasets
-  - \>17000 journal articles
+- NSF-funded 
 
-## LTER Core Research Areas{.smaller}
+. . . 
+
+- Established in 1980
+
+. . . 
+
+- 26 sites currently in the network
+  - & <u>L</u>TER <u>N</u>etwork <u>O</u>ffice
+
+. . . 
+
+- Thousands of investigators
+
+. . . 
+
+- **Hugely** productive!
+  - \>7,000 public datasets
+  - \>17,000 journal articles
+
+## [LTER Core Research Areas]{.edu-purple}{.smaller}
+
+. . . 
 
 - Primary Production {{< fa seedling >}}
 - Populations & Communities {{< fa bugs >}}
@@ -52,68 +65,113 @@ To jump straight to the course content, visit [lter.github.io/ssecr](https://lte
 - Land Use/Cover Change {{< fa sun-plant-wilt >}}
 - Human-Environment Interactions {{< fa industry >}}
 
-## LTER & Synthesis{.smaller}
+## [LTER & Synthesis]{.edu-purple}{.smaller}
 
-- LTER Network Office funds synthesis working groups
+- LNO funds synthesis working groups
   - \~2-4 / year
+
+. . . 
+
 - For LTER, "synthesis" means:
 
-> Integrating <u>existing data</u> from many sources in order to test novel hypotheses
+> Integrating _existing_ data from _many_ sources in order to test _novel_ hypotheses
 
-- Inclusion of LTER data is required but need not be _all_ LTER data
-- Groups are _immensely_ enthusiastic, curious, and productive
+. . . 
 
-## Working Group Process{.smaller}
+- Some (not all) working group data must be from LTER sites
+
+. . .
+
+- Groups are immensely enthusiastic, curious, and productive
+
+## [Working Group Process]{.edu-purple}{.smaller}
 
 ![](images_lter/diagram-group-process.png){fig-align="center" width="65%" alt="The trajectory for group-­based synthesis typically moves from a small leadership group through meetings of various modalities focused on ideation, planning, data discovery, analytical decision-­making, coding, writing/revision and documentation, with each meeting focusing on just a few of these steps. This process is rarely linear and may involve detours, semi-­ independent subgroups and spin-off projects"}
 
 :::{.aside}
-Figure from [Elmendorf _et al._ 2026](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70378)
+Figure from [Elmendorf _et al._ 2026](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70378).
 :::
 
-## Lyon & Synthesis{.smaller}
+## [Working Group Support]{.edu-purple}{.smaller}
 
-- My role at the LNO is to support working groups, including:
-  - Offer advice on reproducibility, organization, coding, etc.
-  - Create & offer workshops & trainings
-  - Write & review code for data harmonization, QC, analysis, visualization, dashboards, etc.
-  - Advise on appropriate statistical tests and interpret results
-  - Draft relevant piece(s) of Methods/Results of peer-reviewed manuscripts
+- LNO data scientist role is to support working groups
+
+. . .
+
+- Offer advice on reproducibility, organization, coding, etc.
+
+. . .
+
+- Create & offer workshops & trainings
+
+. . .
+
+- Write/review code for data harmonization, QC, analysis, visualization, dashboards, etc.
+
+. . .
+
+- Advise on appropriate statistical tests and interpret results
+
+. . .
+
+- Draft relevant pieces of peer-reviewed manuscripts
 
 :::{.aside}
-For more details on the kind of support I provide, visit [lter.github.io/scicomp](https://lter.github.io/scicomp/)
+For more details on data scientist support of working groups, visit [lter.github.io/scicomp](https://lter.github.io/scicomp/).
 :::
 
-## Lyon & Working Groups{.smaller}
+## [Lyon & Working Groups]{.edu-purple}{.smaller}
 
-- From 2022-26, I have supported 180+ researchers across 17 working groups
-  - Often warranted inclusion as a co-author on peer-reviewed papers, datasets, and code products
-- Over time, developed insight into what makes groups function best
-  - Plus common team dynamics obstacles and proven solutions to them
-- Began to offer both technical support and interpersonal support
+- From 2022-26, I supported 180+ researchers across 17 working groups
+  - Often warranted inclusion as a co-author
+
+. . . 
+
+- Over time, developed insight into human dimension
+  - Actions happy/successful groups take to remain so
+  - Team dynamics obstacles and how to solve them
+
+. . . 
+
+- Now offer interpersonal support in addition to data science services
   - E.g., discussing intellectual credit policies, navigating within-team conflict, facilitation of tech-adjacent discussions
 
-## Working Groups & ECRs{.smaller}
+## [Working Groups & ECRs]{.edu-pink}{.smaller}
 
-- Nearly all groups include early career researchers (ECRs)
-  - Typically doctoral students and post-docs
-  - Sometimes Master's and undergraduate students!
+- Nearly all groups include <u>e</u>arly <u>c</u>areer <u>r</u>esearchers
+  - Typically graduate students and post-docs
+  - Sometimes undergraduates!
+
+. . . 
+
 - ECRs get a _ton_ out of participating
   - E.g., networking, leadership opportunities, publications, job opportunities
+
+. . . 
+
 - Groups get a lot out of including ECRs as well!
   - E.g., novel analytical methods, new perspectives, coding/technical literacy
 
-## Synthesis Training & ECRs{.smaller}
+## [Synthesis Training & ECRs]{.edu-pink}{.smaller}
 
 - ECR demand for synthesis training **_far_** outstrips working group capacity
-- Inspired development of a course to provide this training
-  - <u>S</u>ynthesis <u>S</u>kills for <u>E</u>arly <u>C</u>areer <u>R</u>esearchers (SSECR)
-- SSECR aims to train ECRs in needed technical _and_ interpersonal skills
+
+. . . 
+
+- Inspired creation of a course: <u>S</u>ynthesis <u>S</u>kills for <u>E</u>arly <u>C</u>areer <u>R</u>esearchers
+
+. . . 
+
+- SSECR aims to train ECRs in needed technical and interpersonal skills
   - Synthesis science is inherently collaborative 
   - ECRs frequently indicated they weren't formally trained in either sphere
-- Timed to leave students well-prepared to apply for LTER working group funding
 
-## SSECR & LTER Strategic Plan
+. . . 
+
+- Timed to leave students well-prepared to apply for LTER working group funding
+  - Scoped to be useful beyond LTER format of working groups
+
+## [SSECR & LTER Strategic Plan]{.edu-blue}{.smaller}
 
 ![](images_lter/diagram-justice-full.jpg){.absolute alt="Flowchart of 2024 LTER Network strategic plan where (from left to right) actions lead to outputs, lead to long-term outcomes, and finally to two primary impacts" top=89 left=10}
 
@@ -121,74 +179,94 @@ For more details on the kind of support I provide, visit [lter.github.io/scicomp
 ![](images_lter/diagram-justice-ssecr.jpg){.fragment .absolute alt="Flowchart of 2024 LTER Network strategic plan where (from left to right) actions lead to outputs, lead to long-term outcomes, and finally to two primary impacts. Only items related to the SSECR 'action' are included in this version of the graphic" top=60, left=10}
 :::
 
-## Audience{.smaller}
+## [Audience]{.edu-blue}{.smaller}
 
 ::::{.columns}
 :::{.column width="50%"}
 ### Cohort #1 (2024-25)
 
+:::{.fragment}
 - 25 students (Master's / PhD / post-doc)
 - Were actively working at an **LTER site**
-- Willing to commit to **3 hours biweekly for 9 months**
+- Commit to **3 hours biweekly for 9 months**
+:::
 
 :::
 :::{.column width="50%"}
 ### Cohort #2 (2026)
 
+:::{.fragment}
 - 29 students (Master's / PhD / post-doc)
 - Active/past work at **long-term site**
-- Willing to commit to **2 hours weekly for 4 months**
+- Commit to **2 hours weekly for 4 months**
+:::
 
 :::
 ::::
 
 <br>
 
-For both cohorts:
+. . . 
 
 - Wanted students with some prior research experience
   - No requirement for _synthesis_ experience
 
-## SSECR Modality{.smaller}
+## [SSECR Modality]{.edu-blue}{.smaller}
 
 - SSECR is/was offered synchronously (mostly online)
-  - _But_, we wanted course materials to be free and publicly-available
-- Each part was built to maximize utility for asynchronous learners
+  - _But_, having materials be free and publicly-available was a priority
+
+. . . 
+
+- Built to maximize utility for asynchronous & synchronous learners
   - Regardless of LTER Network connection
+
+. . . 
+
 - This ethos shaped several structural elements of the course
-  - In ways that were & weren't readily visible to students
 
-## Development Team{.smaller}
+## [Development Team]{.edu-orange}{.smaller}
 
-- 3 course leads: Marty Downs, Nick Lyon, Carrie Kappel
+- 3 course leads: [Marty Downs](https://orcid.org/0000-0003-2833-956X), [Carrie Kappel](https://www.linkedin.com/in/carrie-kappel-808a0432/), [Nick Lyon](https://njlyon0.github.io/)
+
+. . . 
+
 - 5 additional design team members
+
+. . . 
+
 - 3 additional contributors (narrower focus on content editing/feedback)
-  - 2024 cohort only
-  - TBD for 2026 cohort
+
+. . . 
+
 - 19 panelists / guest speakers
-  - 2024-25 cohort only
-  - TBD for 2026 cohort
 
 :::{.aside}
-
-For full contributor information, visit [lter.github.io/ssecr/instructors](https://lter.github.io/ssecr/instructors.html)
+Additional contributors & panelists/guest numbers from 2024-25 cohort only; TBD for 2026. <br>
+For full contributor information, visit [lter.github.io/ssecr/instructors](https://lter.github.io/ssecr/instructors.html).
 :::
 
-## Course Development Plan{.smaller}
+## [Course Development Plan]{.edu-orange}{.smaller}
 
 1. Define project management framework for tackling a project of this scope
+
+. . . 
+
 2. Scope & draft 14, quasi-independent "modules"
-    - Cover fundamental elements of team synthesis science
-    - Support synchronous and asynchronous learners
-3. Plan & support student-lead synthesis project facet
+    - Cover fundamental elements of team-based synthesis science
+
+. . . 
+
+3. Plan & support student-lead synthesis projects
     - Facilitate students in coalescing into teams around actionable, exciting projects
 
-## 2024-25 Module List{.smaller}
+## [2024-25 Module List]{.edu-orange}{.smaller}
 
 ::::{.columns}
 :::{.column}
 ### Team Science
 
+:::{.fragment}
 - Team Sciences Practices
 - Inclusive Facilitation
 - Project Management^{{< fa star-half >}}^
@@ -196,145 +274,214 @@ For full contributor information, visit [lter.github.io/ssecr/instructors](https
 - Authorship & Intellectual Credit^{{< fa star-half >}}^
 - Next Steps & Logic Models
 - Communicating Findings
+:::
 
 :::
 :::{.column}
 ### Data Science
 
+:::{.fragment}
 - Version Control^{{< fa solid star >}}^
 - Reproducibility Best Practices^{{< fa solid star >}}^
 - Data Discovery & Management^{{< fa star-half-stroke >}}^
 - Data Visualization & Exploration^{{< fa solid star >}}^
 - Data Wrangling^{{< fa solid star >}}^
 - Analysis & Modeling^{{< fa solid star >}}^
-- Reproducible Reports & Website Creation^{{< fa solid star >}}^
+- Notebooks & Website Creation^{{< fa solid star >}}^
 - _Bonus:_ Spatial Data^{{< fa star-half-stroke >}}^
 - _Bonus:_ Interactive Apps with Shiny^{{< fa star-half-stroke >}}^
 
 :::
+:::
 ::::
 
 :::{.aside}
-
-{{< fa star-half >}} Lyon helped design; {{< fa star-half-stroke >}} Lyon fully designed; {{< fa solid star >}} Lyon designed & taught
+{{< fa star-half >}} Lyon helped design; {{< fa star-half-stroke >}} Lyon fully designed; {{< fa solid star >}} Lyon designed & taught.
 :::
 
-## 2026 Module List{.smaller}
+## [2026 Module List]{.edu-orange}{.smaller}
 
 - Move away from data vs. team science dichotomy
-  - _Massive_ re-factoring effort
-  - Created fork before refactoring to preserve live website of 2024 version
+  - _Massive_ refactoring effort
+  - Forked before editing to preserve live 2024 version
+
+. . . 
+
 - Still 14 modules but each features a blend of skills
-  - At least one team sci and one data sci instructor each
-- 2026 cohort begins 9/10 so topics within each module may shift
-  - Refactored site to make module links stable even when content changes
+  - Team & data science instructors paired for each
+
+. . . 
+
+- While refactoring, also changed structure to increase course link stability
 
 :::{.aside}
-
-For a granular view of what changed between cohorts, see [github.com/lter/ssecr/pull/68](https://github.com/lter/ssecr/pull/68) <br>
-To check out the 2024 version, visit [lter.github.io/ssecr-2024](https://lter.github.io/ssecr-2024/)
+To check out the 2024 version, visit [lter.github.io/ssecr-2024](https://lter.github.io/ssecr-2024/). <br> 
+For a granular view of what changed between cohorts, see [github.com/lter/ssecr/pull/68](https://github.com/lter/ssecr/pull/68).
 :::
 
-## Course Development Tools{.smaller}
+## [Development Tool Overview]{.edu-orange}{.smaller}
+
+. . .
 
 - {{< fa brands git-alt >}} [Git](https://git-scm.com/) - version control
+
+. . .
+
 - {{< fa globe >}} [Quarto](https://quarto.org/) - website development
-- {{< fa brands github >}} [GitHub](https://github.com/) - website hosting, continuous integration for website rendering (GitHub Action), project management, team coordination
+
+. . .
+
+- {{< fa brands github >}} [GitHub](https://github.com/) - website hosting, continuous integration for website rendering (GitHub Actions), project management, team coordination
+
+. . . 
+
 - {{< fa brands r-project >}} [R](https://cran.r-project.org/) - embedded code demos
+
+. . . 
+
 - {{< fa brands google-drive >}} [Google Drive](https://workspace.google.com/products/drive/) - internal documentation, course in/outputs 
 
-## Version Control{.smaller}
+. . .
+
+- No specific required <u>i</u>ntegrated <u>d</u>evelopment <u>e</u>nvironment for instructors
+  - Most used [Positron](https://positron.posit.co/), [VS Code](https://code.visualstudio.com/), or [RStudio](https://posit.co/products/open-source/rstudio)
+
+## [Version Control]{.edu-orange}{.smaller}
 
 - Onboarded design team to Git/GitHub use & best practice
-  - Encouraged to adopt [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) syntax in commit messages
+  - Encouraged to adopt [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)-style messages
+
+. . . 
+
 - Mostly working in `main` branch
   - Accessible to largest subset of design team
-  - Branch + Pull Request for major updates between cohorts
-- `CONTRIBUTING.md` for work plan
+  - Branch + Pull Request for major updates
+
+. . . 
+
+- `CONTRIBUTING.md` for collaboration plan
+
+. . . 
+
 - `NEWS.md` + GitHub Releases for DOI (from Zenodo)
 
 :::{.aside}
-
-Check out the primary course repository at [github.com/lter/ssecr](https://github.com/lter/ssecr) <br>
-For more on Conventional Commits, see [here](https://njlyon0.github.io/teach_tutorials/content/version-control.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6f636b2d726f746174652d6c656674203e7d7d-conventional-commits)
+Check out the primary course repository at [github.com/lter/ssecr](https://github.com/lter/ssecr). <br>
+For more on Conventional Commits, see [here](https://njlyon0.github.io/teach_tutorials/content/version-control.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6f636b2d726f746174652d6c656674203e7d7d-conventional-commits).
 :::
 
-## Project Management{.smaller}
+## [Project Management]{.edu-orange}{.smaller}
 
 - Extensive adoption of GitHub issues and milestones
-- Further organization was enabled by a GitHub project
-- Team used issue metadata (e.g., assignee) to:
+
+. . . 
+
+- Further organization enabled by a GitHub project
+
+. . . 
+
+- Team used issues & issue metadata to:
   - Delegate or trade tasks
   - Discuss & document judgment calls
   - Standardize pedagogical approach among modules
+  - Standardize format elements among modules
 
 :::{.aside}
-
 Check out SSECR GitHub issues [here](https://github.com/lter/ssecr/issues); [#1](https://github.com/lter/ssecr/issues/1) nicely aligns with this slide!
 :::
 
-## Website Creation/Maintenance{.smaller}
+## [Website Creation/Maintenance]{.edu-orange}{.smaller}
 
 - Quarto is a computational notebook system
-  - From the makers of RStudio & Positron
-  - Akin to Jupyter Notebooks, successor to RMarkdown
-- Supports highly flexible, low learning curve, website creation & maintenance
-- Combined with GitHub Action for re-deployment of site on push to `main`
-  - Allows direct editing of pages in GitHub
-- Easily supported embedded code chunks for applied tutorials
-  - Cool [code annotation feature](https://quarto.org/docs/authoring/code-annotation.html) within code chunks
+  - From makers of Positron; successor to RMarkdown
+  - Akin to Jupyter Notebooks
 
-## Student Group Support{.smaller}
+. . . 
+
+- Supports highly flexible website design
+  - Low learning curve
+
+. . . 
+
+- Combined with GitHub Action for re-deployment of site
+  - Allows direct editing of pages in GitHub
+
+. . . 
+
+- Easily supports embedded code chunks for applied tutorials
+  - Cool [code annotation features](https://quarto.org/docs/authoring/code-annotation.html) within code chunks
+
+## [Student Group Support]{.edu-orange}{.smaller}
 
 - First cohort yielded four projects
   - Carbon Cycling Responses Across Spatiotemporal Scales
   - Synchrony of Above & Belowground Responses Across Ecosystems
   - Diversity-Stability Relationships
   - Effects of Environmental Drivers Across Ecological Scales
-- I offered similar support as I would to regular working groups
-  - Create GitHub repository (with strong `.gitignore`)
+
+. . . 
+
+- Offered working group-level support
+  - Create GitHub repository (with custom `.gitignore`)
   - Advise on organization, reproducibility, statistical approach, etc.
   - More code review, less direct code writing
   - Offer tutorials extending beyond course content
 
 :::{.aside}
-
-For more on student projects (including team GitHub repositories & websites), check out [lter.github.io/ssecr/projects](https://lter.github.io/ssecr/projects.html)
+For more on student projects (including team GitHub repositories & websites), check out [lter.github.io/ssecr/projects](https://lter.github.io/ssecr/projects.html).
 :::
 
-## Student Group Outcomes{.smaller}
+## [Student Group Outcomes]{.edu-gold}{.smaller}
 
-1. <u>Increased student confidence and competence with team synthesis</u>
+. . . 
+
+1. <u>Increased student skill and confidence with team synthesis</u>
+
+. . . 
+
+
 2. Adoption of version control / reproducibility best practices into non-synthesis work
-3. Strong within-cohort sense of community
-4. Several peer-reviewed papers in progress
-5. One currently-funded [LTER working group](https://lternet.edu/working-groups/integrating-above-and-belowground-community-data-to-understand-ecosystem-temporal-dynamics-and-responses-to-global-change/)
 
-## Lessons Learned{.smaller}
+. . . 
+
+3. Strong within-cohort sense of community
+
+. . . 
+
+4. Several peer-reviewed papers in progress
+
+. . . 
+
+5. One currently-funded [LTER working group](https://lternet.edu/working-groups/integrating-above-and-belowground-community-data-to-understand-ecosystem-temporal-dynamics-and-responses-to-global-change/) (so far!)
+
+## [Lessons Learned]{.edu-gold}{.smaller}
 
 ::::{.columns}
 :::{.column}
 ### Technical
 
+:::{.incremental}
 - Project management schema slightly over-engineered
 - Needed increased 'modularity' within course modules
 - Needed more discussion of AI (esp. generative AI)
   - Guiding principles rather than specific (often quickly-superseded) tools
+:::
 
 :::
 :::{.column}
 ### Interpersonal
 
+:::{.incremental}
 - Mutual student-teacher trust was pre-requisite to course success
 - Should have paid more attention to design team capacity & availability
   - Could increase emphasis on reproducible, low-friction contribution methods
 - Participant feedback _invaluable_ to process
+:::
 
 :::
 ::::
 
 :::{.aside}
-
 (Hopefully not ironic to separate this slide into a dichotomy that SSECR tries to avoid {{< fa face-grin-beam-sweat >}})
 :::
 
