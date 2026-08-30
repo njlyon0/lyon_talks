@@ -637,7 +637,7 @@
     "href": "slides/portfolio_ssecr.html#working-group-support",
     "title": "Synthesis Science Course Development",
     "section": "Working Group Support",
-    "text": "Working Group Support\n\nLNO data scientist role is to support working groups\n\n\n\nOffer advice on reproducibility, organization, coding, etc.\n\n\n\n\nCreate & offer workshops & trainings\n\n\n\n\nWrite/review code for data harmonization, QC, analysis, visualization, dashboards, etc.\n\n\n\n\nAdvise on appropriate statistical tests and interpret results\n\n\n\n\nDraft relevant pieces of peer-reviewed manuscripts\n\n\n\n\nFor more details on data scientist support of working groups, visit lter.github.io/scicomp."
+    "text": "Working Group Support\nMy primary role as the LNO data scientist is to support working groups\n\n\nOffer advice on reproducibility, organization, coding, etc.\n\n\n\n\nCreate & offer workshops & trainings\n\n\n\n\nWrite/review code for data harmonization, QC, analysis, visualization, dashboards, etc.\n\n\n\n\nAdvise on appropriate statistical tests and interpret results\n\n\n\n\nDraft relevant pieces of peer-reviewed manuscripts\n\n\n\n\nFor more details on data scientist support of working groups, visit lter.github.io/scicomp."
   },
   {
     "objectID": "slides/portfolio_ssecr.html#lyon-working-groups",
@@ -672,14 +672,14 @@
     "href": "slides/portfolio_ssecr.html#audience",
     "title": "Synthesis Science Course Development",
     "section": "Audience",
-    "text": "Audience\n\n\nCohort #1 (2024-25)\n\n\n25 students (Master’s / PhD / post-doc)\nWere actively working at an LTER site\nCommit to 3 hours biweekly for 9 months\n\n\n\nCohort #2 (2026)\n\n\n29 students (Master’s / PhD / post-doc)\nActive/past work at long-term site\nCommit to 2 hours weekly for 4 months\n\n\n\n\n\n\nWanted students with some prior research experience\n\nNo requirement for synthesis experience"
+    "text": "Audience\n\n\nCohort #1 (2024-25)\n\n\n25 students (Master’s / PhD / post-doc)\nWere actively working at an LTER site\n\nOr (recent) past work at one\n\nCommit to 3 hours biweekly for 9 months\n\n\n\nCohort #2 (2026)\n\n\n29 students (Master’s / PhD / post-doc)\nActive/past work at a long-term site\n\nNot necessarily “LTER”\n\nCommit to 2 hours weekly for 4 months\n\n\n\n\n\n\nWanted students with some prior research experience\n\nNo requirement for synthesis experience"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#ssecr-modality",
     "href": "slides/portfolio_ssecr.html#ssecr-modality",
     "title": "Synthesis Science Course Development",
     "section": "SSECR Modality",
-    "text": "SSECR Modality\n\nSSECR is/was offered synchronously (mostly online)\n\nBut, having materials be free and publicly-available was a priority\n\n\n\n\nBuilt to maximize utility for asynchronous & synchronous learners\n\nRegardless of LTER Network connection\n\n\n\n\n\nThis ethos shaped several structural elements of the course"
+    "text": "SSECR Modality\n\nSSECR is/was offered synchronously (mostly online)\n\nBut, having materials be free and publicly-available was a priority\n\n\n\n\nBuilt to maximize utility for asynchronous & synchronous learners\n\nRegardless of LTER Network connection\n\n\n\n\n\nThis ethos shaped several structural elements of the course\n\nModule content and organization\nPreference for website pages over slide decks\nActivity & discussion prompt structure"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#development-team",
