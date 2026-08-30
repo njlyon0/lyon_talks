@@ -94,7 +94,7 @@ Figure from [Elmendorf _et al._ 2026](https://besjournals.onlinelibrary.wiley.co
 
 ## [Working Group Support]{.edu-purple}{.smaller}
 
-- LNO data scientist role is to support working groups
+My primary role as the LNO data scientist is to support working groups
 
 . . .
 
@@ -188,6 +188,7 @@ For more details on data scientist support of working groups, visit [lter.github
 :::{.fragment}
 - 25 students (Master's / PhD / post-doc)
 - Were actively working at an **LTER site**
+  - Or (recent) past work at one
 - Commit to **3 hours biweekly for 9 months**
 :::
 
@@ -197,7 +198,8 @@ For more details on data scientist support of working groups, visit [lter.github
 
 :::{.fragment}
 - 29 students (Master's / PhD / post-doc)
-- Active/past work at **long-term site**
+- Active/past work at a **long-term site**
+  - Not necessarily "LTER"
 - Commit to **2 hours weekly for 4 months**
 :::
 
@@ -224,6 +226,9 @@ For more details on data scientist support of working groups, visit [lter.github
 . . . 
 
 - This ethos shaped several structural elements of the course
+  - Module content and organization
+  - Preference for website pages over slide decks
+  - Activity & discussion prompt structure
 
 ## [Development Team]{.edu-orange}{.smaller}
 
@@ -318,6 +323,8 @@ For full contributor information, visit [lter.github.io/ssecr/instructors](https
 To check out the 2024 version, visit [lter.github.io/ssecr-2024](https://lter.github.io/ssecr-2024/). <br> 
 For a granular view of what changed between cohorts, see [github.com/lter/ssecr/pull/68](https://github.com/lter/ssecr/pull/68).
 :::
+
+# [So, How Did We Do It?]{.edu-orange}{.center}
 
 ## [Development Tool Overview]{.edu-orange}{.smaller}
 
