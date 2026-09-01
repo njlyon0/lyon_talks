@@ -324,7 +324,14 @@ To check out the 2024 version, visit [lter.github.io/ssecr-2024](https://lter.gi
 For a granular view of what changed between cohorts, see [github.com/lter/ssecr/pull/68](https://github.com/lter/ssecr/pull/68).
 :::
 
-## [So, How Did We Do It?]{.edu-orange}{.center}
+## [So, How Did We Do It?]{.edu-orange}{background-image="images_lter/2024-ssecr-fellows.jpg" alt="Group photo of 2024 LTER Synthesis Fellows" background-size="contain"}
+
+<!--- 
+## [Thanks! Questions?]{.cream} {.smaller background-image="images_general/pic-flea-beetle.jpg" alt="Photo of a pigweed flea beetle with wings spead, about to take flight"}
+
+![](images_lter/2024-ssecr-fellows.jpg){alt="" width="1000"} 
+
+--->
 
 ## [Development Tool Overview]{.edu-orange}{.smaller}
 
