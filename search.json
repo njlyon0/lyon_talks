@@ -616,7 +616,7 @@
     "href": "slides/portfolio_ssecr.html#lter-core-research-areas",
     "title": "Synthesis Science Course Development",
     "section": "LTER Core Research Areas",
-    "text": "LTER Core Research Areas\n\n\nPrimary Production \nPopulations & Communities \nDisturbance \nOrganic Matter \nInorganic Nutrients \nLand Use/Cover Change \nHuman-Environment Interactions"
+    "text": "LTER Core Research Areas\n\n\n – Primary Production\n – Populations & Communities\n – Disturbance\n – Organic Matter\n – Inorganic Nutrients\n – Land Use/Cover Change\n – Human-Environment Interactions"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#lter-synthesis",
@@ -637,7 +637,7 @@
     "href": "slides/portfolio_ssecr.html#working-group-support",
     "title": "Synthesis Science Course Development",
     "section": "Working Group Support",
-    "text": "Working Group Support\nMy primary role as the LNO data scientist is to support working groups\n\n\nOffer advice on reproducibility, organization, coding, etc.\n\n\n\n\nCreate & offer workshops & trainings\n\n\n\n\nWrite/review code for data harmonization, QC, analysis, visualization, dashboards, etc.\n\n\n\n\nAdvise on appropriate statistical tests and interpret results\n\n\n\n\nDraft relevant pieces of peer-reviewed manuscripts\n\n\n\n\nFor more details on data scientist support of working groups, visit lter.github.io/scicomp."
+    "text": "Working Group Support\nMy primary role as the LNO data scientist is to support working groups\n\n\n – Offer advice on reproducibility, organization, coding, etc.\n\n\n\n\n – Create & offer workshops & trainings\n\n\n\n\n – Write/review code for data harmonization, QC, analysis, visualization, dashboards, etc.\n\n\n\n\n – Advise on appropriate statistical tests and interpret results\n\n\n\n\n – Draft relevant pieces of peer-reviewed manuscripts\n\n\n\n\nFor more details on data scientist support of working groups, visit lter.github.io/scicomp."
   },
   {
     "objectID": "slides/portfolio_ssecr.html#lyon-working-groups",
@@ -686,7 +686,7 @@
     "href": "slides/portfolio_ssecr.html#development-team",
     "title": "Synthesis Science Course Development",
     "section": "Development Team",
-    "text": "Development Team\n\n3 course leads: Marty Downs, Carrie Kappel, Nick Lyon\n\n\n\n5 additional design team members\n\n\n\n\n3 additional contributors (narrower focus on content editing/feedback)\n\n\n\n\n19 panelists / guest speakers\n\n\n\n\nAdditional contributors & panelists/guest numbers from 2024-25 cohort only; TBD for 2026.  For full contributor information, visit lter.github.io/ssecr/instructors."
+    "text": "Development Team\n\n3 course leads:  Marty Downs,  Carrie Kappel,  Nick Lyon\n\n\n\n5 additional design team members\n\n\n\n\n3 additional contributors (narrower focus on content editing/feedback)\n\n\n\n\n19 panelists / guest speakers\n\n\n\n\nAdditional contributors & panelists/guest numbers from 2024-25 cohort only; TBD for 2026.  For full contributor information, visit lter.github.io/ssecr/instructors."
   },
   {
     "objectID": "slides/portfolio_ssecr.html#course-development-plan",
@@ -763,7 +763,7 @@
     "href": "slides/portfolio_ssecr.html#lessons-learned",
     "title": "Synthesis Science Course Development",
     "section": "Lessons Learned",
-    "text": "Lessons Learned\n\n\nTechnical\n\nProject management schema slightly over-engineered\nNeeded increased ‘modularity’ within course modules\nNeeded more discussion of AI (esp. generative AI)\n\nGuiding principles rather than specific (often quickly-superseded) tools\n\n\n\nInterpersonal\n\nMutual student-teacher trust was pre-requisite to course success\nShould have paid more attention to design team capacity & availability\n\nCould increase emphasis on reproducible, low-friction contribution methods\n\nParticipant feedback invaluable to process\n\n\n\n\n(Hopefully not ironic to separate this slide into a dichotomy that SSECR tries to avoid )"
+    "text": "Lessons Learned\n\n\n Technical\n\nProject management schema slightly over-engineered\nNeeded increased ‘modularity’ within course modules\nNeeded more discussion of AI (esp. generative AI)\n\nGuiding principles rather than specific (often quickly-superseded) tools\n\n\n\n Interpersonal\n\nMutual student-teacher trust was pre-requisite to course success\nShould have paid more attention to design team capacity & availability\n\nCould increase emphasis on reproducible, low-friction contribution methods\n\nParticipant feedback invaluable to process\n\n\n\n\n(Hopefully not ironic to separate this slide into a dichotomy that SSECR tries to avoid )"
   },
   {
     "objectID": "slides/portfolio_ssecr.html#thanks-questions",
