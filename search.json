@@ -710,6 +710,13 @@
     "text": "2026 Module List\n\nMove away from data vs. team science dichotomy\n\nMassive refactoring effort\nForked before editing to preserve live 2024 version\n\n\n\n\nStill 14 modules but each features a blend of skills\n\nTeam & data science instructors paired for each\n\n\n\n\n\nWhile refactoring, also changed structure to increase course link stability\n\n\n\n\nTo check out the 2024 version, visit lter.github.io/ssecr-2024.  For a granular view of what changed between cohorts, see github.com/lter/ssecr/pull/68."
   },
   {
+    "objectID": "slides/portfolio_ssecr.html#so-how-did-we-do-it",
+    "href": "slides/portfolio_ssecr.html#so-how-did-we-do-it",
+    "title": "Synthesis Science Course Development",
+    "section": "So, How Did We Do It?",
+    "text": "So, How Did We Do It?"
+  },
+  {
     "objectID": "slides/portfolio_ssecr.html#development-tool-overview",
     "href": "slides/portfolio_ssecr.html#development-tool-overview",
     "title": "Synthesis Science Course Development",
@@ -763,7 +770,14 @@
     "href": "slides/portfolio_ssecr.html#thanks-questions",
     "title": "Synthesis Science Course Development",
     "section": "Thanks! Questions?",
-    "text": "Thanks! Questions?\n\n\n\n\n\nPhoto credit: Nick J Lyon"
+    "text": "Thanks! Questions?\n\n\n\nPhoto credit: Nick J Lyon"
+  },
+  {
+    "objectID": "slides/portfolio_ssecr.html#handing-over-the-reins",
+    "href": "slides/portfolio_ssecr.html#handing-over-the-reins",
+    "title": "Synthesis Science Course Development",
+    "section": "Handing Over the Reins",
+    "text": "Handing Over the Reins\nIn order to transition project leadership, a colleague would need to:\n\n\nExplore the process documents in the Git repo & Google Drive\n\nE.g., CONTRIBUTING.md, contents of “notes/” folder\n\n\n\n\n\nLook at the GitHub issues on the course repository\n\n\n\n\nAsk questions of the rest of the design team\n\nProject management schema developed collaboratively\nSo all design team members are able to onboard new collaborators"
   },
   {
     "objectID": "portfolio.html",
