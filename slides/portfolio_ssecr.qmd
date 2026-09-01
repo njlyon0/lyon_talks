@@ -324,7 +324,7 @@ To check out the 2024 version, visit [lter.github.io/ssecr-2024](https://lter.gi
 For a granular view of what changed between cohorts, see [github.com/lter/ssecr/pull/68](https://github.com/lter/ssecr/pull/68).
 :::
 
-# [So, How Did We Do It?]{.edu-orange}{.center}
+## [So, How Did We Do It?]{.edu-orange}{.center}
 
 ## [Development Tool Overview]{.edu-orange}{.smaller}
 
@@ -500,3 +500,23 @@ For more on student projects (including team GitHub repositories & websites), ch
 :::{.aside}
 [Photo credit: _Nick J Lyon_]{.cream}
 :::
+
+## [Handing Over the Reins]{.edu-gold}{.smaller}
+
+In order to transition project leadership, a colleague would need to:
+
+. . . 
+
+- Explore the process documents in the Git repo & Google Drive
+  - E.g., `CONTRIBUTING.md`, contents of "notes/" folder
+
+. . . 
+
+- Look at the GitHub issues on the course repository
+
+. . . 
+
+- Ask questions of the rest of the design team
+  - Project management schema developed collaboratively
+  - So all design team members are able to onboard new collaborators
+
