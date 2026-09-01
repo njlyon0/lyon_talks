@@ -57,13 +57,13 @@ To check out the course content, visit [lter.github.io/ssecr](https://lter.githu
 
 . . . 
 
-- Primary Production {{< fa seedling >}}
-- Populations & Communities {{< fa bugs >}}
-- Disturbance {{< fa tornado >}}
-- Organic Matter {{< fa poo >}}
-- Inorganic Nutrients {{< fa flask >}}
-- Land Use/Cover Change {{< fa sun-plant-wilt >}}
-- Human-Environment Interactions {{< fa industry >}}
+- {{< fa seedling >}} -- Primary Production
+- {{< fa bugs >}} -- Populations & Communities
+- {{< fa tornado >}} -- Disturbance
+- {{< fa poo >}} -- Organic Matter
+- {{< fa flask >}} -- Inorganic Nutrients
+- {{< fa sun-plant-wilt >}} -- Land Use/Cover Change
+- {{< fa industry >}} -- Human-Environment Interactions
 
 ## [LTER & Synthesis]{.edu-purple}{.smaller}
 
@@ -98,23 +98,23 @@ My primary role as the LNO data scientist is to support working groups
 
 . . .
 
-- Offer advice on reproducibility, organization, coding, etc.
+- {{< fa handshake >}} -- Offer advice on reproducibility, organization, coding, etc.
 
 . . .
 
-- Create & offer workshops & trainings
+- {{< fa chalkboard-user >}} -- Create & offer workshops & trainings
 
 . . .
 
-- Write/review code for data harmonization, QC, analysis, visualization, dashboards, etc.
+- {{< fa code >}} -- Write/review code for data harmonization, QC, analysis, visualization, dashboards, etc.
 
 . . .
 
-- Advise on appropriate statistical tests and interpret results
+- {{< fa magnifying-glass-chart >}} -- Advise on appropriate statistical tests and interpret results
 
 . . .
 
-- Draft relevant pieces of peer-reviewed manuscripts
+- {{< fa file-pen >}} -- Draft relevant pieces of peer-reviewed manuscripts
 
 :::{.aside}
 For more details on data scientist support of working groups, visit [lter.github.io/scicomp](https://lter.github.io/scicomp/).
@@ -232,7 +232,7 @@ For more details on data scientist support of working groups, visit [lter.github
 
 ## [Development Team]{.edu-orange}{.smaller}
 
-- 3 course leads: [Marty Downs](https://orcid.org/0000-0003-2833-956X), [Carrie Kappel](https://www.linkedin.com/in/carrie-kappel-808a0432/), [Nick Lyon](https://njlyon0.github.io/)
+- 3 course leads: {{< fa user-tie >}} [Marty Downs](https://orcid.org/0000-0003-2833-956X), {{< fa user-group >}} [Carrie Kappel](https://www.linkedin.com/in/carrie-kappel-808a0432/), {{< fa user-gear >}} [Nick Lyon](https://njlyon0.github.io/)
 
 . . . 
 
@@ -472,7 +472,7 @@ For more on student projects (including team GitHub repositories & websites), ch
 
 ::::{.columns}
 :::{.column}
-### Technical
+### {{< fa screwdriver-wrench >}} Technical
 
 :::{.incremental}
 - Project management schema slightly over-engineered
@@ -483,7 +483,7 @@ For more on student projects (including team GitHub repositories & websites), ch
 
 :::
 :::{.column}
-### Interpersonal
+### {{< fa pen-ruler >}} Interpersonal
 
 :::{.incremental}
 - Mutual student-teacher trust was pre-requisite to course success
